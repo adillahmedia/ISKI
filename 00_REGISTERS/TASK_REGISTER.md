@@ -26,24 +26,24 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-004 | Establish the controlled document structure and the four project registers. | `00_REGISTERS/` (4 files) and the repository layout | Registers created; historical versions preserved | 2026-12-27 |
 | TASK-005 | Amend the Foundational Identity to v0.3 (UIRT definition). | `ISKI_FOUNDATIONAL_IDENTITY_v0.3.md` | Owner decision DEC-005; diff confined to version line, §5, and the revision history | 2026-12-27 |
 | TASK-006 | Amend the Research Charter to v0.3 (canonical principles, A–G separation, UIRT alignment). | `ISKI_RESEARCH_CHARTER_v0.3.md` | Owner decisions DEC-003, DEC-004, DEC-005 | 2026-12-27 |
+| TASK-009 | Adopt the agent source-verification protocol (replaces the earlier specialist-review-plan task). | `ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md` | DEC-009; escalation rule in force | 2026-12-27 |
+| TASK-012 | Assign a home track to the distributed-capability question (GAP-01). | Research Register updated; RM-005 §9 | Home Track 5, supporting Track 7; question RQ-05-07; H-DIST retained | 2026-12-27 |
+| TASK-015 | First Track 1 verification exercise — apply RM-001's distinctions to a worked example. | `ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md` | Evidence tables per ISKI-VERIF-001 §7; no authentication claim made; proposals P-1…P-3 recorded for owner | 2026-12-27 |
 
 ## 4. Authorised work in progress
 
 | ID | Task | Purpose | Expected output | Dependencies | Review | Completion criteria | Owner approval |
 |---|---|---|---|---|---|---|---|
-| TASK-007 | RM-002 scoping — Islamic Knowledge Domain Map | Identify the major knowledge domains and their relationships. | RM-002 scope document | RM-001 v0.2 accepted; DEC-008 | Agent research; specialist review of domain boundaries | A scope that fixes domains, sources, relationships, and boundaries without collapsing distinctions | Approved (DEC-008) |
-| TASK-008 | RM-005 scoping — UIRT Research Specification | Define the hypothesis, variables, possible tests, and falsification criteria. | RM-005 scope document | DEC-005 (definition); Tracks 2–4 for what recognition would mean | Independent adversarial review essential | A specification that is falsifiable, non-circular, and survives adversarial review | Approved (DEC-008) |
+| TASK-007 | RM-002 — Islamic Knowledge Domain Map | Identify the major knowledge domains and their relationships. Scope approved (DEC-008); v0.1 drafted 2026-12-27. | `ISKI_RM-002_ISLAMIC_KNOWLEDGE_DOMAIN_MAP_v0.1.md` | RM-001 v0.2 accepted; DEC-008; DEC-009 | Agent adversarial pass completed; qualified human review outstanding on CB items | Owner review of v0.1; adoption is an owner decision, not assumed | Approved (DEC-008) |
+| TASK-008 | RM-005 — UIRT Research Specification | Define the hypothesis, variables, possible tests, and falsification criteria. Scope approved (DEC-008); v0.1 drafted 2026-12-27. | `ISKI_RM-005_UIRT_RESEARCH_SPECIFICATION_v0.1.md` | DEC-005 (definition); RM-002 v0.1 drafted; RM-003/RM-004 outstanding | Designated dissenter pass completed; human review outstanding (§3 theology) | Owner review of v0.1 incl. F5 discipline; **no experiment authorised** | Approved (DEC-008) |
 
 ## 5. Open work
 
 | ID | Task | Purpose | Expected output | Dependencies | Review | Completion criteria | Owner approval |
 |---|---|---|---|---|---|---|---|
-| TASK-009 | Adopt the agent source-verification protocol (replaces the earlier specialist-review-plan task) | Establish how the agent verifies sources at this stage, given that no human specialists are engaged. | `ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md` | DEC-009 | Agent; owner informed | Protocol adopted; escalation rule for high-stakes claims in force | No — owner direction 2026-12-27 |
 | TASK-010 | Institutional and investor safeguard options | Answer how the owner preserves mission control with future partners/investors. | Options paper with trade-offs, not a legal recommendation | Governance research | Qualified legal/governance review before any decision | Owner has clear options and consequences | **Yes before any commitment** |
 | TASK-011 | Correct minor document-control issues | Fix the stale Inventory note, the Migration Brief date, missing document IDs, and terminology drift. | Corrected migration documents or a recorded correction list | None | Agent; owner informed | No known factual error remains in the migration set | No |
-| TASK-012 | Assign a home track to the distributed-capability question (GAP-01) | Give the collective-capability hypothesis an owner and a question ID. | Updated Research Register | DEC-008 | Agent | Question has a track, ID, and priority | No |
 | TASK-013 | Decide whether to adopt the additional prohibitions listed only in the Foundational Vision document | Determine whether those prohibitions have standing. | Owner declined (DEC-010) | None | Owner | Decision logged | Closed — declined 2026-12-27 |
-| TASK-015 | First Track 1 verification exercise — apply RM-001's distinctions to a worked example | Demonstrate the verification method on real material and test RM-001's conceptual distinctions against trustworthy sources. | Evidence table following ISKI-VERIF-001 | RM-001 v0.2; ISKI-VERIF-001; DEC-009 | Agent adversarial pass | Evidence table complete; every claim traceable; no authentication claim made | No |
 | TASK-014 | Consider the `ISKI_CORE_DOCUMENTS.md` consolidation | Reduce physical file count while preserving separate logical documents. | Consolidation plan | RM-001 v0.2 and this reconciliation accepted | Owner | No original deleted before the consolidated replacement is checked | **Yes** |
 
 ## 6. Restricted work — not authorised

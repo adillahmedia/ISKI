@@ -46,6 +46,9 @@ These states are distinct and must not be used interchangeably.
 | RM-002-SCOPE | RM-002 Scope — Islamic Knowledge Domain Map | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-002_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 1 | v1.0 initial |
 | RM-005-SCOPE | RM-005 Scope — UIRT Research Specification | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-005_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 5 | v1.0 initial; §10 revised for DEC-009 |
 | ISKI-VERIF-001 | Source Verification Protocol | 1.0 | Adopted working method (owner-directed) | `ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md` | RM-001; ISKI-CHARTER-001 | Track 1 (all tracks) | v1.0 initial |
+| RM-002 | Islamic Knowledge Domain Map | 0.1 | Proposed draft — **not yet ratified**; owner review pending | `ISKI_RM-002_ISLAMIC_KNOWLEDGE_DOMAIN_MAP_v0.1.md` | RM-001; ISKI-FOUNDATION-001; ISKI-CHARTER-001 | Track 1 | v0.1 initial (five-scheme comparison; CB-01…07 contested boundaries) |
+| RM-005 | UIRT Research Specification | 0.1 | Proposed draft — **not yet ratified**; owner review pending; specifies protocol only, authorises no experiment | `ISKI_RM-005_UIRT_RESEARCH_SPECIFICATION_v0.1.md` | DEC-005; RM-002; ISKI-FOUNDATION-001; ISKI-CHARTER-001 | Track 5 | v0.1 initial (non-circularity rule NR-1; falsification F1–F6; alternative explanations AE-1…7; dissenter pass) |
+| ISKI-VERIF-EX-001 | Track 1 Verification Exercise 001 (TASK-015) | 1.0 | Agent analysis — not scholarly authentication, not ratified | `ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md` | RM-001; ISKI-VERIF-001 | Track 1 | v1.0 initial (intention-ḥadīth cluster + Q 1:4 contrast; proposals P-1…P-3) |
 
 **Note on identifiers:** `ISKI-FOUNDATION-001` and `RM-001` carry their original internal IDs. `ISKI-CHARTER-001` and `ISKI-MAP-001` were assigned by the agent on 2026-12-27 because the source documents had no internal ID. These assignments are document-control acts, not owner policy decisions.
 
@@ -90,10 +93,10 @@ These are handoff aids. They do not replace the core documents and do not indepe
 | ID | Deliverable | Track | Status | Location |
 |---|---|---|---|---|
 | RM-001 | Source and Authority Framework | 1 | Exists — v0.2, proposed not ratified | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.2.md` |
-| RM-002 | Islamic Knowledge Domain Map | 1 | Scoping approved; not started | — |
+| RM-002 | Islamic Knowledge Domain Map | 1 | v0.1 drafted 2026-12-27; owner review pending | `ISKI_RM-002_ISLAMIC_KNOWLEDGE_DOMAIN_MAP_v0.1.md` |
 | RM-003 | Machine-Readable Knowledge Requirements | 2 | Not started | — |
 | RM-004 | AI Ethics and Responsibility Framework | 4 | Not started | — |
-| RM-005 | UIRT Research Specification | 5 | Scoping approved; not started | — |
+| RM-005 | UIRT Research Specification | 5 | v0.1 drafted 2026-12-27; owner review pending | `ISKI_RM-005_UIRT_RESEARCH_SPECIFICATION_v0.1.md` |
 | RM-006 | Pluralistic Infrastructure Framework | 6 | Not started | — |
 | RM-007 | Technical Requirements and Risk Assessment | 7 | Not started | — |
 | RM-008 | Governance and Independence Framework | 8 | Not started | — |

@@ -51,6 +51,9 @@ These are established project directions recorded in the migration register. The
 | Engagement of qualified human specialists | Governance | Charter §9; RM-001 §13 | **Deferred by owner direction (DEC-009)** — agent verification only at this stage |
 | Institutional and investor safeguard options | Governance design | Critical Conversation Handoff §10 | Open — research, then owner |
 | Correction of minor document-control issues (stale Inventory note, Migration Brief date, missing document IDs) | Editorial | First-session report C14–C17, F10 | Open — agent |
+| Adoption of RM-002 v0.1 Islamic Knowledge Domain Map (10 domains D1–D10; contested boundaries CB-01…07) | Research deliverable | `ISKI_RM-002_ISLAMIC_KNOWLEDGE_DOMAIN_MAP_v0.1.md` (TASK-007) | **Open — owner** (drafted 2026-12-27; not adopted by drafting) |
+| Adoption of RM-005 v0.1 UIRT Research Specification, including non-circularity rule NR-1 and falsification discipline F5 | Research deliverable / hypothesis governance | `ISKI_RM-005_UIRT_RESEARCH_SPECIFICATION_v0.1.md` (TASK-008) | **Open — owner** (drafted 2026-12-27; specifies a protocol only — no experiment authorised) |
+| RM-001 candidate amendments P-1 (locator scheme), P-2 (compiler arrangement), P-3 (digital publisher provenance) | Framework amendment | ISKI-VERIF-EX-001 §10 (TASK-015) | **Open — owner** (proposals only; RM-001 remains v0.2) |
 
 ## 6. Historical decisions — not verified, not current
 
