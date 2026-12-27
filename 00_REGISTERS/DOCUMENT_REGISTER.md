@@ -41,7 +41,7 @@ These states are distinct and must not be used interchangeably.
 | ISKI-FOUNDATION-001 | Foundational Identity | 0.3 | Proposed draft — not yet ratified | `ISKI_FOUNDATIONAL_IDENTITY_v0.3.md` | — | All | v0.1 founding draft; v0.2 proposed draft + rename + reframing; v0.3 UIRT definition |
 | ISKI-CHARTER-001 | Research Charter | 0.3 | Proposed draft — not yet ratified | `ISKI_RESEARCH_CHARTER_v0.3.md` | ISKI-FOUNDATION-001 | All | v0.1 initial; v0.2 parent update + ecosystem; v0.3 principles + A–G note + UIRT |
 | ISKI-MAP-001 | Research Map | 0.1 | Proposed research plan — not yet ratified | `ISKI_RESEARCH_MAP_v0.1.md` | ISKI-CHARTER-001 (implied) | All | v0.1 initial |
-| RM-001 | Source and Authority Framework | 0.2 | Proposed research framework — not yet ratified | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.2.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001 | Track 1 | v0.1 initial; v0.2 R1–R3 integrated |
+| RM-001 | Source and Authority Framework | 0.3 | Proposed research framework — not yet ratified | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.3.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001 | Track 1 | v0.1 initial; v0.2 R1–R3 integrated; v0.3 P-1…P-3 (DEC-012) |
 | ISKI-REPORT-001 | First Session Report: Comprehension and Reconciliation | 1.0 | Agent analysis — not ratified | `ISKI_FIRST_SESSION_REPORT_v1.0.md` | — | All | v1.0 initial; Addendum A (2026-12-27) |
 | RM-002-SCOPE | RM-002 Scope — Islamic Knowledge Domain Map | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-002_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 1 | v1.0 initial |
 | RM-005-SCOPE | RM-005 Scope — UIRT Research Specification | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-005_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 5 | v1.0 initial; §10 revised for DEC-009 |
@@ -49,6 +49,7 @@ These states are distinct and must not be used interchangeably.
 | RM-002 | Islamic Knowledge Domain Map | 0.1 | Proposed draft — **not yet ratified**; owner review pending | `ISKI_RM-002_ISLAMIC_KNOWLEDGE_DOMAIN_MAP_v0.1.md` | RM-001; ISKI-FOUNDATION-001; ISKI-CHARTER-001 | Track 1 | v0.1 initial (five-scheme comparison; CB-01…07 contested boundaries) |
 | RM-005 | UIRT Research Specification | 0.1 | Proposed draft — **not yet ratified**; owner review pending; specifies protocol only, authorises no experiment | `ISKI_RM-005_UIRT_RESEARCH_SPECIFICATION_v0.1.md` | DEC-005; RM-002; ISKI-FOUNDATION-001; ISKI-CHARTER-001 | Track 5 | v0.1 initial (non-circularity rule NR-1; falsification F1–F6; alternative explanations AE-1…7; dissenter pass) |
 | ISKI-VERIF-EX-001 | Track 1 Verification Exercise 001 (TASK-015) | 1.0 | Agent analysis — not scholarly authentication, not ratified | `ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md` | RM-001; ISKI-VERIF-001 | Track 1 | v1.0 initial (intention-ḥadīth cluster + Q 1:4 contrast; proposals P-1…P-3) |
+| ISKI-VERIF-EX-002 | Track 1 Verification Exercise 002 (TASK-016) | 1.0 | Agent analysis — not scholarly authentication, not ratified | `ISKI_TRACK1_VERIFICATION_EXERCISE_002_v1.0.md` | RM-001 v0.3; ISKI-VERIF-001 | Track 1 | v1.0 initial (mistake/forgetfulness/compulsion cluster; many debated routes; tests P-1…P-3) |
 
 **Note on identifiers:** `ISKI-FOUNDATION-001` and `RM-001` carry their original internal IDs. `ISKI-CHARTER-001` and `ISKI-MAP-001` were assigned by the agent on 2026-12-27 because the source documents had no internal ID. These assignments are document-control acts, not owner policy decisions.
 
@@ -61,6 +62,7 @@ These states are distinct and must not be used interchangeably.
 | ISKI-CHARTER-001 | Research Charter | 0.1 | Superseded | `02_HISTORICAL/ISKI_RESEARCH_CHARTER_v0.1.md` | v0.2 |
 | ISKI-CHARTER-001 | Research Charter | 0.2 | Superseded | `02_HISTORICAL/ISKI_RESEARCH_CHARTER_v0.2.md` | v0.3 |
 | RM-001 | Source and Authority Framework | 0.1 | Superseded | `02_HISTORICAL/ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.1.md` | v0.2 |
+| RM-001 | Source and Authority Framework | 0.2 | Superseded | `02_HISTORICAL/ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.2.md` | v0.3 |
 
 **Integrity note:** RM-001 v0.1 was preserved byte-identical to the supplied source (SHA-256 `017c9b124e3afda9…`). The Foundational Identity v0.1 and Research Charter v0.1 files were retrieved from the owner's Drive `ISKI` folder and match the sizes recorded there.
 
@@ -92,7 +94,7 @@ These are handoff aids. They do not replace the core documents and do not indepe
 
 | ID | Deliverable | Track | Status | Location |
 |---|---|---|---|---|
-| RM-001 | Source and Authority Framework | 1 | Exists — v0.2, proposed not ratified | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.2.md` |
+| RM-001 | Source and Authority Framework | 1 | Exists — v0.3, proposed not ratified | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.3.md` |
 | RM-002 | Islamic Knowledge Domain Map | 1 | v0.1 drafted 2026-12-27; owner review pending | `ISKI_RM-002_ISLAMIC_KNOWLEDGE_DOMAIN_MAP_v0.1.md` |
 | RM-003 | Machine-Readable Knowledge Requirements | 2 | Not started | — |
 | RM-004 | AI Ethics and Responsibility Framework | 4 | Not started | — |
