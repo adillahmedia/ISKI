@@ -44,7 +44,8 @@ These states are distinct and must not be used interchangeably.
 | RM-001 | Source and Authority Framework | 0.2 | Proposed research framework — not yet ratified | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.2.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001 | Track 1 | v0.1 initial; v0.2 R1–R3 integrated |
 | ISKI-REPORT-001 | First Session Report: Comprehension and Reconciliation | 1.0 | Agent analysis — not ratified | `ISKI_FIRST_SESSION_REPORT_v1.0.md` | — | All | v1.0 initial; Addendum A (2026-12-27) |
 | RM-002-SCOPE | RM-002 Scope — Islamic Knowledge Domain Map | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-002_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 1 | v1.0 initial |
-| RM-005-SCOPE | RM-005 Scope — UIRT Research Specification | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-005_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 5 | v1.0 initial |
+| RM-005-SCOPE | RM-005 Scope — UIRT Research Specification | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-005_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 5 | v1.0 initial; §10 revised for DEC-009 |
+| ISKI-VERIF-001 | Source Verification Protocol | 1.0 | Adopted working method (owner-directed) | `ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md` | RM-001; ISKI-CHARTER-001 | Track 1 (all tracks) | v1.0 initial |
 
 **Note on identifiers:** `ISKI-FOUNDATION-001` and `RM-001` carry their original internal IDs. `ISKI-CHARTER-001` and `ISKI-MAP-001` were assigned by the agent on 2026-12-27 because the source documents had no internal ID. These assignments are document-control acts, not owner policy decisions.
 

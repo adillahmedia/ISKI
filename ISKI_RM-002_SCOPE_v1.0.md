@@ -82,8 +82,12 @@ The Research Map places the domain map immediately after the source and authorit
 
 ## 9. Review requirements
 
-- Independent adversarial critic.
-- Specialist review of the theology, law, and Qur'anic studies boundaries.
+Owner direction (2026-12-27): no human specialists are engaged at this stage. Verification is performed by the agent against trustworthy sources, following `ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md`.
+
+- Independent adversarial review by a separate agent pass.
+- Agent-performed comparison against primary and recognised scholarly sources, with a full evidence table per boundary.
+- Any boundary with high-stakes theological or legal consequence is marked **"requires qualified human review"** and is not treated as settled.
+- Engaging specialist reviewers remains an owner decision for a later stage.
 
 ## 10. Completion criteria
 

@@ -39,15 +39,16 @@ These are established project directions recorded in the migration register. The
 | DEC-006 | Confirmed that the historical control records are **unavailable and outside project scope**. | The records were not in the migration package; the owner confirmed they are not meant for this project. | Historical identifiers (`SEQ-REORDER-001`, `GATE-4`, `GATE4-SCOPE-001`, `TASK-010`, `DM-CONCEPT-001`, `DQ-06/07/08/09`, `F-03`, `L-1`) must not be treated as current. The Charter's research stages and the Research Map's phases govern by default. | First-session report C18, Output G4 | **In force** |
 | DEC-007 | Approved the **repository as the controlled home** and the creation of the four project registers. | The project needed a version-controlled, portable record independent of any single provider. | Registers created in `00_REGISTERS/`. Drive `ISKI` folder remains the owner's working copy. | First-session report Output G5 | **In force** |
 | DEC-008 | Approved **RM-002 and RM-005 scoping** as research work. | These are the next foundational deliverables and unblock Tracks 2–5. | Research may proceed. No implementation, no data, no infrastructure. | First-session report Output G6 | **In force** |
+| DEC-009 | Directed that **no human specialists are engaged at this stage**; the agent performs source verification by comparison against trustworthy sources. | The owner confirmed that bringing in people is not an option now and that the agent should proceed as it sees fit. | `ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md` adopted. Agent verification is **not** qualified scholarly authentication; high-stakes claims must be flagged "requires qualified human review" and are not treated as settled. | Owner instruction 2026-12-27 | **In force** |
+| DEC-010 | **Declined** to adopt the additional prohibitions that appear only in the Foundational Vision document. | The owner chose to leave them as migration commentary rather than elevate them to policy. | Those items have no standing in the Charter or Identity. They remain recorded in the Vision document as context. | Owner instruction 2026-12-27; first-session report C8, TASK-013 | **Closed — declined** |
 
 ## 5. Proposals and recommendations not yet decided
 
 | Item | Nature | Basis | Status |
 |---|---|---|---|
 | Ratification of the Foundational Identity, Research Charter, Research Map, and RM-001 | Governance decision | All core documents are "proposed — not yet ratified" | **Open — owner** |
-| Adoption of the additional prohibitions listed only in the Foundational Vision document | Policy | First-session report C8 | Open — owner |
 | Consolidation into `ISKI_CORE_DOCUMENTS.md` | Document-control | Migration Master Brief §15 | Deferred |
-| Specialist review plan for Track 1 | Operational | First-session report F8 | Open — owner (engaging people) |
+| Engagement of qualified human specialists | Governance | Charter §9; RM-001 §13 | **Deferred by owner direction (DEC-009)** — agent verification only at this stage |
 | Institutional and investor safeguard options | Governance design | Critical Conversation Handoff §10 | Open — research, then owner |
 | Correction of minor document-control issues (stale Inventory note, Migration Brief date, missing document IDs) | Editorial | First-session report C14–C17, F10 | Open — agent |
 

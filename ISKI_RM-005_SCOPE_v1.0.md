@@ -99,10 +99,13 @@ Any change to this definition requires owner approval. This scope does not have 
 
 ## 10. Review requirements
 
-- **Independent adversarial review — mandatory.**
-- Philosophy of mind / epistemology reviewer.
-- AI safety and alignment reviewer.
-- A designated reviewer tasked specifically with arguing that UIRT is false, incoherent, or unfalsifiable.
+Owner direction (2026-12-27): no human specialists are engaged at this stage. Verification is performed by the agent against trustworthy sources, following `ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md`.
+
+- **Independent adversarial review by separate agent passes — mandatory.**
+- A designated dissenter pass tasked specifically with arguing that UIRT is false, incoherent, or unfalsifiable.
+- Agent-performed literature review across AI safety, philosophy of mind, and epistemology, with full evidence tables.
+- Any claim that would carry public or institutional weight is marked **"requires qualified human review"** before it is used outside the project.
+- Engaging external specialist reviewers remains an owner decision for a later stage.
 
 ## 11. Completion criteria
 

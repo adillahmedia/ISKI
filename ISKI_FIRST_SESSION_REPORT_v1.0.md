@@ -761,4 +761,35 @@ Nothing else changed.
 
 ---
 
+# Addendum B — Further owner decisions (2026-12-27)
+
+## B.1 Decisions
+
+| Item | Decision | Register reference |
+|---|---|---|
+| Specialist review | **No human specialists at this stage.** The agent performs source verification by comparison against trustworthy sources. | DEC-009 |
+| Additional prohibitions | **Declined.** The prohibitions appearing only in the Foundational Vision document are not adopted and remain migration commentary. | DEC-010 |
+
+## B.2 How verification will work at this stage
+
+Owner direction is recorded in `ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md`. The protocol states the limitation plainly:
+
+> Agent verification is **not** qualified human scholarly authentication. It does not establish hadith grading, resolve a scholarly disagreement, issue a ruling, or settle a theological question. Any authentication-grade or high-stakes religious claim remains unverified until a qualified human scholar reviews it.
+
+The protocol permits the agent to compare claims against multiple independent trustworthy sources, record exactly what each source says with edition and locator, distinguish source statements from agent inference, produce traceable evidence tables, and state where evidence is insufficient.
+
+It forbids the agent from declaring a hadith authentic or weak, resolving a disagreement, presenting inference as a scholarly finding, or treating dependent sources as independent confirmation. High-stakes claims must be flagged **"requires qualified human review"** and are not treated as settled.
+
+## B.3 Consequences for the scopes
+
+RM-002 §9 and RM-005 §10 were revised. Adversarial review is performed by separate agent passes; any claim carrying public or institutional weight is flagged for qualified human review before external use. Engaging external specialists remains an owner decision for a later stage.
+
+## B.4 Status of the open items
+
+- Engagement of qualified human specialists: **deferred by owner direction.**
+- Additional prohibitions: **closed — declined.**
+- Next: RM-002 and RM-005 research, and the first Track 1 verification exercise (TASK-015).
+
+---
+
 **END OF FIRST SESSION REPORT**
