@@ -1,0 +1,97 @@
+# ISKI — Decision Log
+
+**Document ID:** ISKI-REG-DEC
+**Version:** 1.0
+**Status:** Active project register
+**Maintained by:** Arena Agent
+**Last updated:** 2026-12-27
+
+---
+
+## 1. Purpose
+
+This log separates what the project owner has actually decided from what is merely proposed, hypothesised, or historically recorded. Silence is never approval. An agent recommendation is never an owner decision.
+
+## 2. How to read it
+
+Each entry records: the decision, its date, its authority, the reason, the implications, the documentary basis, and its current status.
+
+## 3. Standing owner directions
+
+These are established project directions recorded in the migration register. They remain in force unless the owner changes them.
+
+| ID | Decision | Date | Authority | Basis | Status |
+|---|---|---|---|---|---|
+| DEC-000a | The project is named **ISKI — Islamic Scholarly Knowledge Infrastructure**. Former names and conversational-LLM product framing must not be revived. | 2026-12-27 | Project owner | `ISKI_CURRENT_DECISIONS_AND_OUTSTANDING_WORK_v1.0.md` §3.4; Identity v0.1→v0.2 rename | In force |
+| DEC-000b | UIRT is a research hypothesis, not an established scientific law. | 2026-12-27 | Project owner | Same, §3.2; Identity §5; Charter §5 | In force |
+| DEC-000c | Participation is open to people who disagree with Islamic premises; other communities should be encouraged to build equivalent infrastructures. | 2026-12-27 | Project owner | Same, §3.3; Identity §6; Charter §2–3 | In force |
+| DEC-000d | ISKI must not claim that access to knowledge guarantees AI acceptance, alignment, or correct conduct. | 2026-12-27 | Project owner | Identity §4; Charter §11 | In force |
+
+## 4. Owner decisions of 2026-12-27
+
+| ID | Decision | Reason | Implications | Basis | Status |
+|---|---|---|---|---|---|
+| DEC-001 | Approved RM-001 amendments **R1** (hadith transmission structure), **R2** (claim-level traceability), **R3** (conceptual record distinctions). | The framework needed more precise hadith structure, claim traceability, and a richer conceptual model. | RM-001 had to be revised to v0.2. Categories A–G preserved. No final schema. | `ISKI_RM-001_..._v0.2.md` (Approved Revision Instructions) | **Integrated** — applied and verified 2026-12-27 |
+| DEC-002 | **Accepted** the integrated RM-001 v0.2. | The revision correctly applied R1–R3 and nothing else. | RM-001 v0.2 becomes the working Track 1 framework. | First-session report Output G1 | **In force** |
+| DEC-003 | Adopted the **canonical 10-item governing principles**, placed in Charter §2.1. | Two migration documents carried different lists (10 vs 8); the project needed one authoritative list. | The 10-item list prevails. The 8-item list in the Current Decisions register is superseded as a statement of principles. | First-session report C6, Output G2 | **In force** |
+| DEC-004 | Resolved the **A–G collision**: Charter A–G are claim classifications; RM-001 A–G are source categories; the two must never be cross-referenced by letter. | The same letters meant different things in a parent and child document, which would corrupt research records. | Charter §4.1 carries the separating note. RM-001 categories unchanged. | First-session report C3, Output G2 | **In force** |
+| DEC-005 | Defined **UIRT as recognition only**, framed around a sufficiently advanced level of general intelligence. Acceptance and conduct are separate dependent research questions. | The Identity said "recognise and accept" while the Charter and Research Map said "recognise"; the hypothesis needed one fixed, non-circular definition. | Identity v0.3 §5 and Charter v0.3 §5 now agree. RM-005 must be written against this definition. | First-session report C4–C5, Output G3 | **In force** |
+| DEC-006 | Confirmed that the historical control records are **unavailable and outside project scope**. | The records were not in the migration package; the owner confirmed they are not meant for this project. | Historical identifiers (`SEQ-REORDER-001`, `GATE-4`, `GATE4-SCOPE-001`, `TASK-010`, `DM-CONCEPT-001`, `DQ-06/07/08/09`, `F-03`, `L-1`) must not be treated as current. The Charter's research stages and the Research Map's phases govern by default. | First-session report C18, Output G4 | **In force** |
+| DEC-007 | Approved the **repository as the controlled home** and the creation of the four project registers. | The project needed a version-controlled, portable record independent of any single provider. | Registers created in `00_REGISTERS/`. Drive `ISKI` folder remains the owner's working copy. | First-session report Output G5 | **In force** |
+| DEC-008 | Approved **RM-002 and RM-005 scoping** as research work. | These are the next foundational deliverables and unblock Tracks 2–5. | Research may proceed. No implementation, no data, no infrastructure. | First-session report Output G6 | **In force** |
+
+## 5. Proposals and recommendations not yet decided
+
+| Item | Nature | Basis | Status |
+|---|---|---|---|
+| Ratification of the Foundational Identity, Research Charter, Research Map, and RM-001 | Governance decision | All core documents are "proposed — not yet ratified" | **Open — owner** |
+| Adoption of the additional prohibitions listed only in the Foundational Vision document | Policy | First-session report C8 | Open — owner |
+| Consolidation into `ISKI_CORE_DOCUMENTS.md` | Document-control | Migration Master Brief §15 | Deferred |
+| Specialist review plan for Track 1 | Operational | First-session report F8 | Open — owner (engaging people) |
+| Institutional and investor safeguard options | Governance design | Critical Conversation Handoff §10 | Open — research, then owner |
+| Correction of minor document-control issues (stale Inventory note, Migration Brief date, missing document IDs) | Editorial | First-session report C14–C17, F10 | Open — agent |
+
+## 6. Historical decisions — not verified, not current
+
+These appear in the migration register as historical leads. The owner confirmed on 2026-12-27 that the controlling records are unavailable and out of scope. They are recorded here only so they are not silently reused.
+
+| Identifier | Recorded meaning | Status |
+|---|---|---|
+| `SEQ-REORDER-001` | 8-stage sequence ending in production ingestion | **Unverified — do not treat as current** |
+| `GATE-4` | Technology-evaluation scoping, not architecture readiness | **Unverified** |
+| `GATE4-SCOPE-001` | Scoping by requirement IDs | **Unverified** |
+| `TASK-010` | Steward acceptance of four artifacts | **Unverified** |
+| `DM-CONCEPT-001` | Canonical data model concept | **Unverified** |
+| `DQ-06`, `DQ-07`, `DQ-08`, `DQ-09` | Open design questions | **Unverified** |
+| `F-03` | Quarantined issue; documentation only | **Unverified** |
+| `L-1` | Production source selection unauthorised | **Unverified** |
+
+## 7. Activities not authorised
+
+| Restricted activity | Basis |
+|---|---|
+| Database schema implementation | Charter §15; Research Map §7; Migration Brief §12; Blueprint §13 |
+| Production corpus ingestion | Same |
+| Production embeddings or indexes | Same |
+| Automatic merging of duplicate traditions or records | Same |
+| Insertion of AI-generated text into source matn | Same |
+| Modification of original source artifacts without authority | Same |
+| Production source selection | Migration Brief §12; Blueprint §13 |
+| Treating technology evaluation as implementation permission | First Session Prompt §9; Blueprint §12 |
+| Treating a proposed pilot as production permission | First Session Prompt §9 |
+| Unauthorised implementation tasks generally | Migration Brief §12 |
+
+Research, analysis, documentation, requirements work, and carefully scoped technology evaluation remain permitted within their defined boundaries.
+
+## 8. Recording rules
+
+1. Do not mark a decision approved because an agent recommends it.
+2. Do not mark a document ratified because it has been revised.
+3. Do not mark a task complete without evidence.
+4. Preserve original wording and decision history when a status changes.
+5. Record the source and date of every status change.
+6. Separate agent recommendations from owner decisions.
+
+---
+
+**END OF DECISION LOG**

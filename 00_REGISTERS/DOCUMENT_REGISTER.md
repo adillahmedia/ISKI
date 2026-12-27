@@ -1,0 +1,113 @@
+# ISKI — Document Register
+
+**Document ID:** ISKI-REG-DOC
+**Version:** 1.0
+**Status:** Active project register
+**Maintained by:** Arena Agent
+**Last updated:** 2026-12-27
+
+---
+
+## 1. Purpose
+
+This register records the identity, version, status, location, authority, and change history of every ISKI-controlled document. It exists so that no document is mistaken for another, no version is lost, and no proposal is confused with an approved decision.
+
+## 2. Status definitions
+
+These states are distinct and must not be used interchangeably.
+
+| Status | Meaning |
+|---|---|
+| **Drafted** | Text has been prepared. |
+| **Proposed** | Presented for consideration; not approved. |
+| **Owner-approved** | The project owner has explicitly approved the content or a specific change. |
+| **Integrated** | An approved change has been incorporated into the target document. |
+| **Ratified** | The document has passed the project's formal adoption process. |
+| **Implemented** | An authorised design or decision has been put into operation. |
+| **Verified** | Evidence has been examined and confirms the claimed state. |
+| **Superseded** | Replaced by a later version; retained for history. |
+| **Withdrawn** | No longer in force. |
+
+## 3. Controlled storage
+
+- **Controlled home:** this repository (`adillahmedia/ISKI`, branch `arena/39426489-iski`).
+- **Owner's working copy:** Google Drive folder `ISKI`.
+- **Rule:** the repository is the version-controlled authority. The Drive folder holds the owner's working copies. Edits are made in the repository first, then mirrored to Drive. Do not edit the two independently.
+
+## 4. Current controlled documents
+
+| ID | Title | Version | Status | Location | Parent | Track | Change history |
+|---|---|---|---|---|---|---|---|
+| ISKI-FOUNDATION-001 | Foundational Identity | 0.3 | Proposed draft — not yet ratified | `ISKI_FOUNDATIONAL_IDENTITY_v0.3.md` | — | All | v0.1 founding draft; v0.2 proposed draft + rename + reframing; v0.3 UIRT definition |
+| ISKI-CHARTER-001 | Research Charter | 0.3 | Proposed draft — not yet ratified | `ISKI_RESEARCH_CHARTER_v0.3.md` | ISKI-FOUNDATION-001 | All | v0.1 initial; v0.2 parent update + ecosystem; v0.3 principles + A–G note + UIRT |
+| ISKI-MAP-001 | Research Map | 0.1 | Proposed research plan — not yet ratified | `ISKI_RESEARCH_MAP_v0.1.md` | ISKI-CHARTER-001 (implied) | All | v0.1 initial |
+| RM-001 | Source and Authority Framework | 0.2 | Proposed research framework — not yet ratified | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.2.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001 | Track 1 | v0.1 initial; v0.2 R1–R3 integrated |
+| ISKI-REPORT-001 | First Session Report: Comprehension and Reconciliation | 1.0 | Agent analysis — not ratified | `ISKI_FIRST_SESSION_REPORT_v1.0.md` | — | All | v1.0 initial; Addendum A (2026-12-27) |
+| RM-002-SCOPE | RM-002 Scope — Islamic Knowledge Domain Map | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-002_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 1 | v1.0 initial |
+| RM-005-SCOPE | RM-005 Scope — UIRT Research Specification | 1.0 | Approved scope — **not** the deliverable | `ISKI_RM-005_SCOPE_v1.0.md` | ISKI-FOUNDATION-001; ISKI-CHARTER-001; ISKI-MAP-001 | Track 5 | v1.0 initial |
+
+**Note on identifiers:** `ISKI-FOUNDATION-001` and `RM-001` carry their original internal IDs. `ISKI-CHARTER-001` and `ISKI-MAP-001` were assigned by the agent on 2026-12-27 because the source documents had no internal ID. These assignments are document-control acts, not owner policy decisions.
+
+## 5. Historical documents (superseded, retained)
+
+| ID | Title | Version | Status | Location | Replaced by |
+|---|---|---|---|---|---|
+| ISKI-FOUNDATION-001 | Foundational Identity | 0.1 | Superseded | `02_HISTORICAL/ISKI_FOUNDATIONAL_IDENTITY_v0.1.md` | v0.2 |
+| ISKI-FOUNDATION-001 | Foundational Identity | 0.2 | Superseded | `02_HISTORICAL/ISKI_FOUNDATIONAL_IDENTITY_v0.2.md` | v0.3 |
+| ISKI-CHARTER-001 | Research Charter | 0.1 | Superseded | `02_HISTORICAL/ISKI_RESEARCH_CHARTER_v0.1.md` | v0.2 |
+| ISKI-CHARTER-001 | Research Charter | 0.2 | Superseded | `02_HISTORICAL/ISKI_RESEARCH_CHARTER_v0.2.md` | v0.3 |
+| RM-001 | Source and Authority Framework | 0.1 | Superseded | `02_HISTORICAL/ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.1.md` | v0.2 |
+
+**Integrity note:** RM-001 v0.1 was preserved byte-identical to the supplied source (SHA-256 `017c9b124e3afda9…`). The Foundational Identity v0.1 and Research Charter v0.1 files were retrieved from the owner's Drive `ISKI` folder and match the sizes recorded there.
+
+## 6. Migration and operational documents
+
+These are handoff aids. They do not replace the core documents and do not independently create governance authority. They are not versioned as controlled ISKI documents.
+
+| Filename | Version | Status |
+|---|---|---|
+| `ISKI_ARENA_MIGRATION_MASTER_BRIEF_v1.0.md` | (none stated) | Migration reference |
+| `ISKI_ARENA_AGENT_MASTER_PROMPT_v1.0.md` | 1.0 | Proposed operating prompt |
+| `ISKI_FOUNDATIONAL_VISION_AND_STRATEGIC_CONTEXT_v1.0.md` | 1.0 | Migration reference |
+| `ISKI_RESEARCH_AND_GOVERNANCE_BLUEPRINT_v1.0.md` | 1.0 | Proposed operational blueprint |
+| `ISKI_CURRENT_DECISIONS_AND_OUTSTANDING_WORK_v1.0.md` | 1.0 | Proposed migration reference |
+| `ISKI_DOCUMENT_AND_RESEARCH_INVENTORY_v1.0.md` | 1.0 | Proposed migration reference |
+| `ISKI_CRITICAL_CONVERSATION_HANDOFF_v1.0.md` | 1.0 | Migration reference |
+| `ISKI_ARENA_FIRST_SESSION_PROMPT_v1.0.md` | 1.0 | Proposed operational prompt |
+
+## 7. Registers
+
+| ID | Title | Location |
+|---|---|---|
+| ISKI-REG-DOC | Document Register | `00_REGISTERS/DOCUMENT_REGISTER.md` |
+| ISKI-REG-DEC | Decision Log | `00_REGISTERS/DECISION_LOG.md` |
+| ISKI-REG-RES | Research Register | `00_REGISTERS/RESEARCH_REGISTER.md` |
+| ISKI-REG-TASK | Task Register | `00_REGISTERS/TASK_REGISTER.md` |
+
+## 8. Research deliverables
+
+| ID | Deliverable | Track | Status | Location |
+|---|---|---|---|---|
+| RM-001 | Source and Authority Framework | 1 | Exists — v0.2, proposed not ratified | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.2.md` |
+| RM-002 | Islamic Knowledge Domain Map | 1 | Scoping approved; not started | — |
+| RM-003 | Machine-Readable Knowledge Requirements | 2 | Not started | — |
+| RM-004 | AI Ethics and Responsibility Framework | 4 | Not started | — |
+| RM-005 | UIRT Research Specification | 5 | Scoping approved; not started | — |
+| RM-006 | Pluralistic Infrastructure Framework | 6 | Not started | — |
+| RM-007 | Technical Requirements and Risk Assessment | 7 | Not started | — |
+| RM-008 | Governance and Independence Framework | 8 | Not started | — |
+
+Completion of these deliverables does not authorise production implementation.
+
+## 9. Maintenance rules
+
+1. Record a document when it is created, revised, superseded, ratified, or withdrawn.
+2. Never delete a historical version.
+3. Never overwrite a source document with a summary.
+4. Record the source of authority for every status change.
+5. A filename never establishes a version; the internal metadata does.
+6. When a document is revised, update this register and the Decision Log in the same pass.
+
+---
+
+**END OF DOCUMENT REGISTER**
