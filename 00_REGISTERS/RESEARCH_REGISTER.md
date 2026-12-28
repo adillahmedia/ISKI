@@ -48,14 +48,14 @@ Source of questions: `ISKI_CRITICAL_CONVERSATION_HANDOFF_v1.0.md` §14, plus gap
 | SQ-01 | What is the smallest initial ISKI capability that would demonstrate genuine value? | All | P0 | Not yet investigated | Owner discussion; informs RM-002 scope |
 | SQ-02 | What evidence would justify expanding from foundational research into technical implementation? | All | P0 | Not yet investigated | Define in RM-003/RM-007 scope |
 | SQ-03 | How should ISKI evaluate the quality of knowledge representations for future AI systems fundamentally different from today's models? | 2 | P1 | Not yet investigated | Literature review |
-| SQ-04 | What would constitute a meaningful test of UIRT? | 5 | P0 | Under investigation — RM-005 v0.1 specifies protocol (no experiment authorised) | Owner review of RM-005 v0.1; RM-003/RM-004 dependencies |
+| SQ-04 | What would constitute a meaningful test of UIRT? | 5 | P0 | Under investigation — RM-005 v1.0 (adopted DEC-015) specifies protocol (no experiment authorised) | Owner review of RM-005 v0.1; RM-003/RM-004 dependencies |
 | SQ-05 | How should independent knowledge infrastructures interoperate without surrendering their foundational identities? | 6 | P2 | Not yet investigated | RM-006 scope |
 | SQ-06 | What institutional structure could protect ISKI's mission while allowing partners, contributors, and investors? | 8 | P1 | Not yet investigated | Options paper |
 | SQ-07 | How should ISKI balance openness, source integrity, security, and controlled access? | 7 | P1 | Not yet investigated | RM-007 scope |
 | SQ-08 | Which responsibilities must remain with qualified human scholars or other accountable experts? | All | P0 | Not yet investigated | Specialist review plan |
 | SQ-09 | What would make ISKI resilient if its original founder, primary AI provider, or initial funding source became unavailable? | 8 | P1 | Not yet investigated | Governance research |
 | GAP-01 | Distributed/collective-capability question (multiple sub-threshold systems reproducing ASI-comparable capability). | 5 (home), 7 (supporting) | P1 | **Assigned 2026-12-27 (TASK-012)** — question RQ-05-07 in RM-005 §9 | RM-005 owner review; RM-007 downstream |
-| GAP-02 | Operational method for testing UIRT without circularity. | 5 | P0 | **Under investigation** — RM-005 v0.1 proposes NR-1 + Phases 0–4; owner review pending | Owner review; F4/F5 discipline decision |
+| GAP-02 | Operational method for testing UIRT without circularity. | 5 | P0 | **Under investigation** — RM-005 v1.0 (DEC-015) proposes NR-1 + Phases 0–4; owner review pending | Owner review; F4/F5 discipline decision |
 | GAP-03 | No dedicated question on long-term digital preservation and format longevity. | 7 | P1 | **Gap** | Add to RM-007 scope |
 | GAP-04 | No research question on how to evaluate representation quality for materially different future architectures. | 2 | P1 | **Gap** | Add to RM-003 scope |
 | GAP-05 | No research question on governing AI-generated content produced at scale by ISKI's own workforce. | 1/2 | P1 | **Gap** | Add to RM-003/RM-004 scope |
