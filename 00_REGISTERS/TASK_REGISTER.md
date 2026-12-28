@@ -45,6 +45,7 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-029 | Record founder's supplementary reasoning as DEC-021 addendum (shareable structure; competition of truth; domination incentives cannot be fought with domination means). | Decision Log DEC-021 (supplemented); RM-004 §3 C3 addendum | Verbatim-faithful paraphrase of founder's later same-day message; linked forward to RM-006 scoping rationale | 2026-12-28 |
 | TASK-030 | Execute owner adoption of RM-004 with DEC-021 conclusions formalised (DEC-022). | `ISKI_RM-004_AI_ETHICS_AND_RESPONSIBILITY_FRAMEWORK_v0.2.md` | Diff v0.1→v0.2 confined to header + §3.1 FC-1…FC-7 + §10.1; v0.1 preserved in `02_HISTORICAL/`; registers/README updated | 2026-12-28 |
 | TASK-031 | Draft RM-006 scope (Pluralistic Infrastructure Framework, Track 6) — next step directed by owner with RM-004 adoption. | `ISKI_RM-006_SCOPE_v1.0.md` | House scope format; DEC-000c/DEC-021 FC-5 grounding; common/independent boundary as core question; no outreach or research authorised until owner approves scope | 2026-12-28 |
+| TASK-032 | Draft RM-006 Pluralistic Infrastructure Framework v0.1 under approved scope (DEC-023). | `ISKI_RM-006_PLURALISTIC_INFRASTRUCTURE_FRAMEWORK_v0.1.md` | Common/independent boundary mapped with RM-003 traces; interoperability I-1…I-6 stated as framework requirements; competition-of-truth posture + anti-capture safeguards (§§4–5); adversarial pass recorded; no outreach/standard authorised | 2026-12-28 |
 
 ## 4. Authorised work in progress
 

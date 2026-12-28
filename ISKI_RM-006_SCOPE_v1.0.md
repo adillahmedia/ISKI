@@ -2,7 +2,7 @@
 
 **Document ID:** RM-006-SCOPE
 **Version:** 1.0
-**Status:** Draft scope — **owner approval pending**; this is **not** the completed RM-006 deliverable, and no RM-006 research is authorised until the owner approves this scope
+**Status:** Approved scope (owner DEC-023, 2026-12-28) — authorises drafting RM-006 only; this is **not** the completed RM-006 deliverable
 **Parent documents:** ISKI Foundational Identity v0.3 (§6); ISKI Research Charter v0.3 (§§2–3); ISKI Research Map v0.1 §6 (Track 6); RM-002 v1.0; RM-003 v0.2; RM-004 v0.2 (esp. §3.1 FC-5, §6); DEC-000c; DEC-021
 **Research track:** Track 6 — Pluralistic Knowledge Infrastructure Ecosystem
 **Prepared:** 2026-12-28 (directed by the owner, together with RM-004 adoption)
