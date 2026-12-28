@@ -48,7 +48,7 @@ Source of questions: `ISKI_CRITICAL_CONVERSATION_HANDOFF_v1.0.md` §14, plus gap
 | SQ-01 | What is the smallest initial ISKI capability that would demonstrate genuine value? | All | P0 | Not yet investigated | Owner discussion; informs RM-002 scope |
 | SQ-02 | What evidence would justify expanding from foundational research into technical implementation? | All | P0 | Not yet investigated | Define in RM-003/RM-007 scope |
 | SQ-03 | How should ISKI evaluate the quality of knowledge representations for future AI systems fundamentally different from today's models? | 2 | P1 | Not yet investigated | Literature review |
-| SQ-04 | What would constitute a meaningful test of UIRT? | 5 | P0 | Under investigation — RM-005 v1.0 (adopted DEC-015) specifies protocol (no experiment authorised) | Owner review of RM-005 v0.1; RM-003/RM-004 dependencies |
+| SQ-04 | What would constitute a meaningful test of UIRT? | 5 | P0 | Under investigation — RM-005 v1.0 (adopted DEC-015) specifies protocol (no experiment authorised) | Owner review of RM-005 v1.0; RM-003/RM-004 dependencies |
 | SQ-05 | How should independent knowledge infrastructures interoperate without surrendering their foundational identities? | 6 | P2 | Not yet investigated | RM-006 scope |
 | SQ-06 | What institutional structure could protect ISKI's mission while allowing partners, contributors, and investors? | 8 | P1 | Not yet investigated | Options paper |
 | SQ-07 | How should ISKI balance openness, source integrity, security, and controlled access? | 7 | P1 | Not yet investigated | RM-007 scope |
