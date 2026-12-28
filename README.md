@@ -19,6 +19,7 @@ ISKI/
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md       TASK-015 worked example (RM-001 test)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_002_v1.0.md       TASK-016 second worked example (RM-001 v0.3 test)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_003_v1.0.md       TASK-018 third worked example (cross-tradition test)
+├── ISKI_TRACK1_VERIFICATION_EXERCISE_004_v1.0.md       TASK-024 fourth worked example (RM-003 non-ḥadīth re-test)
 ├── ISKI_FIRST_SESSION_REPORT_v1.0.md        First-session comprehension and reconciliation
 ├── 01_MIGRATION_PACKAGE/                    Original migration-package sources (verbatim, DEC-016)
 ├── 00_REGISTERS/
