@@ -42,6 +42,7 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-026 | Draft RM-004 scope (AI Ethics and Responsibility Framework, Track 4) — next step directed by owner with RM-003 adoption. | `ISKI_RM-004_SCOPE_v1.0.md` | House scope format; DEC-000d/DEC-003/DEC-005 boundaries stated; no research authorised until owner approves scope | 2026-12-28 |
 | TASK-027 | Draft RM-004 AI Ethics and Responsibility Framework v0.1 under approved scope (DEC-020). | `ISKI_RM-004_AI_ETHICS_AND_RESPONSIBILITY_FRAMEWORK_v0.1.md` | All ten Charter §2.1 principles mapped (duty/limitation/boundary) with parent traces; conflicts C1–C3 typed as recordable states; DEC-000d non-guarantee honoured throughout; adversarial pass recorded (§7); no enforcement designed | 2026-12-28 |
 | TASK-028 | Record founder decision DEC-021 (C3 resolved in favour of examinability) and amend RM-004 §§3/7/8 accordingly. | Decision Log DEC-021; RM-004 v0.1 amended | Owner's three-point reasoning recorded faithfully; original conflict analysis retained with resolution appended; RM-007 constraint stated | 2026-12-28 |
+| TASK-029 | Record founder's supplementary reasoning as DEC-021 addendum (shareable structure; competition of truth; domination incentives cannot be fought with domination means). | Decision Log DEC-021 (supplemented); RM-004 §3 C3 addendum | Verbatim-faithful paraphrase of founder's later same-day message; linked forward to RM-006 scoping rationale | 2026-12-28 |
 
 ## 4. Authorised work in progress
 
