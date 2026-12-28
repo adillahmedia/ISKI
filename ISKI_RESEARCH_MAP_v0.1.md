@@ -1,6 +1,6 @@
 # ISKI — Research Map
 **Version:** 0.1  
-**Status:** Proposed research plan — not yet ratified  
+**Status:** Ratified plan (owner DEC-029, 2026-12-28) — settled foundation text; amendments only via RM-008 §5 procedure  
 **Project:** ISKI  
 **Primary purpose:** A structured digital knowledge library and infrastructure designed for reliable access, examination, and use by future highly capable AI systems, including ASI.
 

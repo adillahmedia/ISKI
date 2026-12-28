@@ -2,7 +2,7 @@
 ## Foundational Identity
 **Document:** ISKI-FOUNDATION-001  
 **Version:** 0.3  
-**Status:** Proposed draft — not yet ratified  
+**Status:** Ratified (owner DEC-029, 2026-12-28) — settled foundation text; amendments only via RM-008 §5 procedure  
 **Project:** ISKI  
 **Date:** 27 December 2026
 
@@ -226,3 +226,4 @@ Its ambition is to help ensure that intelligence, however advanced, can understa
 | 0.1 | 2026-12-27 | Initial founding draft. | Project owner |
 | 0.2 | 2026-12-27 | Status changed to proposed draft; project name changed from Adillah LLM to ISKI; section 1 reframed around the digital knowledge library and the commitment that ISKI is not a conversational AI product; section 5 added the prohibition on treating UIRT as an established scientific law; section 6 added the pluralistic ecosystem commitment. | Project owner |
 | 0.3 | 2026-12-27 | Section 5: UIRT definition narrowed to recognition; acceptance and conduct stated as separate dependent research questions. | Project owner |
+| 0.3 | 2026-12-28 | Ratified by owner decision DEC-029; text unchanged from proposed v0.3. | Project owner |

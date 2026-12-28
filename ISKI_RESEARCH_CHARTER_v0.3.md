@@ -1,6 +1,6 @@
 # ISKI — Research Charter
 **Version:** 0.3  
-**Status:** Proposed draft — not yet ratified  
+**Status:** Ratified (owner DEC-029, 2026-12-28) — settled foundation text; amendments only via RM-008 §5 procedure  
 **Parent document:** ISKI Foundational Identity v0.3  
 **Project:** ISKI  
 **Infrastructure concept:** Islamic Scholarly Knowledge Infrastructure (ISKI)
@@ -379,3 +379,4 @@ The larger objective is a world in which no single intelligence, institution, id
 | 0.1 | 2026-12-27 | Initial proposed draft. | Project owner |
 | 0.2 | 2026-12-27 | Parent reference updated to Foundational Identity v0.2; project name changed from Adillah LLM to ISKI; section 3 strengthened the commitment to encourage independent equivalent infrastructures. | Project owner |
 | 0.3 | 2026-12-27 | Added section 2.1 canonical governing principles; added the note separating the Charter's claim classifications (A–G) from RM-001's source categories (A–G); clarified that UIRT concerns recognition, with acceptance and conduct as separate dependent questions. | Project owner |
+| 0.3 | 2026-12-28 | Ratified by owner decision DEC-029; text unchanged from proposed v0.3. | Project owner |

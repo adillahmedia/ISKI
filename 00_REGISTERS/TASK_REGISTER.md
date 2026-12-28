@@ -56,6 +56,8 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-040 | Execute RM-007 gate G-2: export-and-independent-rebuild demonstration (owner-directed). | `ISKI_GATE_G2_EXPORT_REBUILD_EXERCISE_v1.0.md` | Single-file git bundle (303 KB) rebuilt offline; HEAD identical (f5c7381…), fsck clean, 51-file sha256 manifest byte-identical; G-2 evidence produced, owner acceptance pending | 2026-12-28 |
 | TASK-041 | Draft Phase B schema-stage scope (owner: "Finish Phase B first before Phase C to E"). | `ISKI_SCHEMA_STAGE_SCOPE_v1.0.md` | REQ-01…11/N-1 → specification; EX-001…004 as acceptance fixtures; decision-list discipline; no implementation authorised until owner approves scope | 2026-12-28 |
 | TASK-042 | Draft technology-evaluation scope (Phase E), sequenced after Phase B per owner instruction. | `ISKI_TECHNOLOGY_EVALUATION_SCOPE_v1.0.md` | TR-01…26 criteria matrix; desk-only; execution gated on Phase B completion + owner scope approval; no trials authorised | 2026-12-28 |
+| TASK-043 | TASK-010 phase 1: record owner vision inputs (V-1…V-4) and deliver partner/funder options briefing. | `ISKI_PARTNER_OPTIONS_BRIEFING_v0.1.md` | Vision recorded 2026-12-28; 10 partner types briefed against RM-008 F-criteria + V-1/V-2; owner accept/conditional/avoid marks pending; no commitment authorised | 2026-12-28 |
+| TASK-044 | Execute owner ratification of core documents (DEC-029). | Identity v0.3; Charter v0.3; RM-001 v0.3; Research Map v0.1 | Status lines updated in all four; version-history ratification rows added (Identity, Charter); texts otherwise unchanged; registers/README updated | 2026-12-28 |
 
 ## 4. Authorised work in progress
 
@@ -68,7 +70,7 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 
 | ID | Task | Purpose | Expected output | Dependencies | Review | Completion criteria | Owner approval |
 |---|---|---|---|---|---|---|---|
-| TASK-010 | Institutional and investor safeguard options | Answer how the owner preserves mission control with future partners/investors. | Options paper with trade-offs, not a legal recommendation | Governance research | Qualified legal/governance review before any decision | Owner has clear options and consequences | **Yes before any commitment** |
+| TASK-010 | Institutional and investor safeguard options | Answer how the owner preserves mission control with future partners/investors. | Options paper with trade-offs, not a legal recommendation | Governance research | Qualified legal/governance review before any decision; owner vision V-1…V-4 recorded 2026-12-28 (TASK-043) | Owner has clear options and consequences | **Yes before any commitment** |
 | TASK-011 | Correct minor document-control issues | Fix the stale Inventory note, the Migration Brief date, missing document IDs, and terminology drift. | Corrected migration documents or a recorded correction list | None | Agent; owner informed | No known factual error remains in the migration set | No |
 | TASK-013 | Decide whether to adopt the additional prohibitions listed only in the Foundational Vision document | Determine whether those prohibitions have standing. | Owner declined (DEC-010) | None | Owner | Decision logged | Closed — declined 2026-12-27 |
 | TASK-014 | Consider the `ISKI_CORE_DOCUMENTS.md` consolidation | Reduce physical file count while preserving separate logical documents. | Consolidation plan | RM-001 v0.2 and this reconciliation accepted | Owner | No original deleted before the consolidated replacement is checked | **Yes** |

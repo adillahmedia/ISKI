@@ -1,7 +1,7 @@
 # ISKI — Source and Authority Framework
 **Document ID:** RM-001  
 **Version:** 0.3  
-**Status:** Proposed research framework — not yet ratified  
+**Status:** Ratified framework (owner DEC-029, 2026-12-28) — settled foundation text; amendments only via RM-008 §5 procedure  
 **Parent documents:** ISKI Foundational Identity v0.2; ISKI Research Charter v0.2  
 **Research track:** Track 1 — Foundational Knowledge and Source Integrity
 
