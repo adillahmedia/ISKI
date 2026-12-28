@@ -2,7 +2,7 @@
 
 **Document ID:** RM-008-SCOPE
 **Version:** 1.0
-**Status:** Draft scope — **owner approval pending**; this is **not** the completed RM-008 deliverable, and no RM-008 research is authorised until the owner approves this scope
+**Status:** Approved scope (owner DEC-027, 2026-12-28) — authorises drafting RM-008 only; this is **not** the completed RM-008 deliverable
 **Parent documents:** ISKI Research Map v0.1 §8 (Track 8); ISKI Foundational Identity v0.3; ISKI Research Charter v0.3 (§2.1 P9/P10, §11); RM-004 v0.2 (FC-7, §8); RM-006 v1.0 (§5, §8 O-2); RM-007 v1.0 (TR‑23/26, G‑1, O‑2); DEC-000a…026 (decision-record precedent); TASK-010 (companion — see §3)
 **Research track:** Track 8 — Governance, Independence, and Long-Term Stewardship
 **Prepared:** 2026-12-28 (directed by the owner, together with RM-007 adoption)
