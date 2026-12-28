@@ -48,6 +48,7 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-032 | Draft RM-006 Pluralistic Infrastructure Framework v0.1 under approved scope (DEC-023). | `ISKI_RM-006_PLURALISTIC_INFRASTRUCTURE_FRAMEWORK_v0.1.md` | Common/independent boundary mapped with RM-003 traces; interoperability I-1…I-6 stated as framework requirements; competition-of-truth posture + anti-capture safeguards (§§4–5); adversarial pass recorded; no outreach/standard authorised | 2026-12-28 |
 | TASK-033 | Execute owner adoption of RM-006 as v1.0 (DEC-024). | `ISKI_RM-006_PLURALISTIC_INFRASTRUCTURE_FRAMEWORK_v1.0.md` | Diff v0.1→v1.0 = version/status lines only; v0.1 preserved in `02_HISTORICAL/`; registers/README updated | 2026-12-28 |
 | TASK-034 | Draft RM-007 scope (Technical Requirements and Risk Assessment, Track 7). | `ISKI_RM-007_SCOPE_v1.0.md` | House scope format; Map §7 charter grounded (vendor-independent outcome, lawful-access constraint); DEC-017 assessed not presumed; no schema/implementation authorised until owner approves scope | 2026-12-28 |
+| TASK-035 | Draft RM-007 Technical Requirements and Risk Assessment v0.1 under approved scope (DEC-025), with web desk research. | `ISKI_RM-007_TECHNICAL_REQUIREMENTS_AND_RISK_ASSESSMENT_v0.1.md` | TR-01…26 traced to REQ/I/UIRT parents with acceptance criteria; GitHub-only adequacy assessed (§3); risk register R-1…R-8 incl. poisoning evidence; readiness gates G-1…G-5; adversarial pass recorded; no schema/implementation authorised | 2026-12-28 |
 
 ## 4. Authorised work in progress
 

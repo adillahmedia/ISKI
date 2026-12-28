@@ -2,7 +2,7 @@
 
 **Document ID:** RM-007-SCOPE
 **Version:** 1.0
-**Status:** Draft scope — **owner approval pending**; this is **not** the completed RM-007 deliverable, and no RM-007 research is authorised until the owner approves this scope
+**Status:** Approved scope (owner DEC-025, 2026-12-28) — authorises drafting RM-007 only; this is **not** the completed RM-007 deliverable
 **Parent documents:** ISKI Research Map v0.1 §7 (Track 7); RM-001 v0.3; RM-003 v0.2 (REQ-01…11); RM-004 v0.2 (esp. §§7–8, FC-4/FC-7); RM-005 v1.0 (UIRT); RM-006 v1.0 (I-1…I-6); DEC-017 (GitHub-only operation)
 **Research track:** Track 7 — AI Access, Security, and Infrastructure Resilience
 **Prepared:** 2026-12-28 (directed by the owner, together with RM-006 adoption)
