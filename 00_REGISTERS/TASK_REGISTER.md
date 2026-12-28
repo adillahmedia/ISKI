@@ -61,6 +61,7 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-045 | TASK-010 phase 2: derive partner safeguard criteria from owner acceptance of all options (DEC-030). | `ISKI_PARTNER_SAFEGUARD_CRITERIA_v0.1.md` | Universal safeguards U-1…U-7 (V-1…V-4 × RM-008 F-1…F-5); per-type guardrails for all 10 types; acceptance ≠ deal approval stated; no commitment authorised; briefing marks updated | 2026-12-28 |
 | TASK-046 | Draft Phase B schema specification under approved scope (DEC-031). | `ISKI_SCHEMA_SPECIFICATION_v0.1.md` | 13-entity logical schema traced to REQ-01…11/N-1…N-6; constraints C-1…C-10; EX-001…004 fixture acceptance tests; owner decision list D-1…D-9; adversarial pass recorded; no implementation authorised | 2026-12-28 |
 | TASK-047 | Record owner D-item decisions (DEC-032) in schema specification §9.1; execute D-7 trustworthy Qurʾān-source survey. | `ISKI_SCHEMA_SPECIFICATION_v0.1.md` §9.1 | D-2/3/5/6 agreed; D-9 source-based resolution (tarīkh/rijāl kitāb); D-7 survey: KFGQPC texts via quran.ws (SHA-256 provenance), Wahy, pdf.quran.ws; Tanzil secondary; D-1/D-4/D-8 deferred | 2026-12-28 |
+| TASK-048 | Execute owner adoption of schema specification as v1.0 (DEC-033); Phase B complete. | `ISKI_SCHEMA_SPECIFICATION_v1.0.md` | Diff v0.1→v1.0 = version/status lines only; v0.1 preserved in `02_HISTORICAL/`; registers/README updated | 2026-12-28 |
 
 ## 4. Authorised work in progress
 
