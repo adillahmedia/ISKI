@@ -20,7 +20,8 @@ ISKI/
 ├── ISKI_RM-006_SCOPE_v1.0.md                 RM-006 Scope (approved DEC-023)
 ├── ISKI_RM-006_PLURALISTIC_INFRASTRUCTURE_FRAMEWORK_v1.0.md  RM-006 Pluralistic Framework (adopted v1.0, DEC-024)
 ├── ISKI_RM-007_SCOPE_v1.0.md                 RM-007 Scope (approved DEC-025)
-├── ISKI_RM-007_TECHNICAL_REQUIREMENTS_AND_RISK_ASSESSMENT_v0.1.md  RM-007 Technical Requirements (draft v0.1)
+├── ISKI_RM-007_TECHNICAL_REQUIREMENTS_AND_RISK_ASSESSMENT_v1.0.md  RM-007 Technical Requirements (adopted v1.0, DEC-026)
+├── ISKI_RM-008_SCOPE_v1.0.md                 RM-008 Scope (draft — owner approval pending)
 ├── ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md           How agent verification is performed (DEC-009)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md       TASK-015 worked example (RM-001 test)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_002_v1.0.md       TASK-016 second worked example (RM-001 v0.3 test)
@@ -46,7 +47,7 @@ ISKI/
 
 ## Current status
 
-All four core documents are **proposed and not yet ratified**. RM-001 exists as v0.3; RM-002 and RM-005 are adopted as v1.0 (DEC-014/DEC-015, 2026-12-28); RM-003 is adopted as v0.2 (DEC-019); RM-004 is adopted as v0.2 (DEC-022); RM-007 scope is approved (DEC-025) and its v0.1 requirements draft awaits owner review. No implementation is authorised, and agent verification is not scholarly authentication (see the Source Verification Protocol).
+All four core documents are **proposed and not yet ratified**. RM-001 exists as v0.3; RM-002 and RM-005 are adopted as v1.0 (DEC-014/DEC-015, 2026-12-28); RM-003 is adopted as v0.2 (DEC-019); RM-004 is adopted as v0.2 (DEC-022); RM-007 is adopted as v1.0 (DEC-026); RM-008 scope is drafted and awaits owner approval. No implementation is authorised, and agent verification is not scholarly authentication (see the Source Verification Protocol).
 
 ## Standing rules
 

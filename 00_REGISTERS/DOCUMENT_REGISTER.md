@@ -63,7 +63,8 @@ These states are distinct and must not be used interchangeably.
 | RM-004 | AI Ethics and Responsibility Framework | 0.2 | **Adopted working framework** (DEC-022, 2026-12-28); framework only, no enforcement design, no efficacy claim | `ISKI_RM-004_AI_ETHICS_AND_RESPONSIBILITY_FRAMEWORK_v0.2.md` | Charter §2.1/§11; RM-003 v0.2; RM-004-SCOPE (DEC-020) | Track 4 | v0.1 initial (P1–P10; C1–C3; TASK-027/028); v0.2 adopted + DEC-021 conclusions FC-1…FC-7 (DEC-022) |
 | RM-006-SCOPE | RM-006 Scope — Pluralistic Infrastructure Framework | 1.0 | **Approved scope** (DEC-023, 2026-12-28); authorises RM-006 drafting only | `ISKI_RM-006_SCOPE_v1.0.md` | Identity §6; Charter §§2–3; RM-004 v0.2 FC-5 | Track 6 | v1.0 initial (TASK-031) |
 | RM-006 | Pluralistic Infrastructure Framework | 1.0 | **Adopted working framework** (DEC-024, 2026-12-28); framework only, no outreach/standard authorised | `ISKI_RM-006_PLURALISTIC_INFRASTRUCTURE_FRAMEWORK_v1.0.md` | Identity §6; Charter §§2–3; RM-004 v0.2 FC-5; RM-006-SCOPE (DEC-023) | Track 6 | v0.1 initial (boundary; I-1…I-6; TASK-032); v1.0 adopted (DEC-024) |
-| RM-007 | Technical Requirements and Risk Assessment | 0.1 | Proposed draft — **not yet ratified**; requirements/risk only, no schema/implementation authorised | `ISKI_RM-007_TECHNICAL_REQUIREMENTS_AND_RISK_ASSESSMENT_v0.1.md` | Map §7; RM-003 v0.2; RM-005 v1.0; RM-006 v1.0; RM-007-SCOPE (DEC-025) | Track 7 | v0.1 initial (TR-01…26; GitHub adequacy §3; risks R-1…R-8; gates G-1…G-5; TASK-035) |
+| RM-007 | Technical Requirements and Risk Assessment | 1.0 | **Adopted working framework** (DEC-026, 2026-12-28); requirements/risk only, no schema/implementation authorised | `ISKI_RM-007_TECHNICAL_REQUIREMENTS_AND_RISK_ASSESSMENT_v1.0.md` | Map §7; RM-003 v0.2; RM-005 v1.0; RM-006 v1.0; RM-007-SCOPE (DEC-025) | Track 7 | v0.1 initial (TR-01…26; TASK-035); v1.0 adopted (DEC-026) |
+| RM-008-SCOPE | RM-008 Scope — Governance, Independence, and Long-Term Stewardship | 1.0 | Draft scope — **owner approval pending**; authorises nothing yet | `ISKI_RM-008_SCOPE_v1.0.md` | Map §8; Charter P9/P10; RM-006 §5; RM-007 v1.0 | Track 8 | v1.0 initial (TASK-037) |
 | RM-007-SCOPE | RM-007 Scope — Technical Requirements and Risk Assessment | 1.0 | **Approved scope** (DEC-025, 2026-12-28); authorises RM-007 drafting only | `ISKI_RM-007_SCOPE_v1.0.md` | Map §7; RM-003 v0.2; RM-005 v1.0; RM-006 v1.0; DEC-017 | Track 7 | v1.0 initial (TASK-034); scope approved (DEC-025) |
 | ISKI-VERIF-EX-001 | Track 1 Verification Exercise 001 (TASK-015) | 1.0 | Agent analysis — not scholarly authentication, not ratified | `ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md` | RM-001; ISKI-VERIF-001 | Track 1 | v1.0 initial (intention-ḥadīth cluster + Q 1:4 contrast; proposals P-1…P-3) |
 | ISKI-VERIF-EX-002 | Track 1 Verification Exercise 002 (TASK-016) | 1.0 | Agent analysis — not scholarly authentication, not ratified | `ISKI_TRACK1_VERIFICATION_EXERCISE_002_v1.0.md` | RM-001 v0.3; ISKI-VERIF-001 | Track 1 | v1.0 initial (mistake/forgetfulness/compulsion cluster; many debated routes; tests P-1…P-3) |
@@ -87,6 +88,7 @@ These states are distinct and must not be used interchangeably.
 | RM-003 | Machine-Readable Knowledge Requirements | 0.1 | Superseded (adopted as v0.2, DEC-019) | `02_HISTORICAL/ISKI_RM-003_MACHINE_READABLE_KNOWLEDGE_REQUIREMENTS_v0.1.md` | v0.2 |
 | RM-004 | AI Ethics and Responsibility Framework | 0.1 | Superseded (adopted as v0.2, DEC-022) | `02_HISTORICAL/ISKI_RM-004_AI_ETHICS_AND_RESPONSIBILITY_FRAMEWORK_v0.1.md` | v0.2 |
 | RM-006 | Pluralistic Infrastructure Framework | 0.1 | Superseded (adopted as v1.0, DEC-024) | `02_HISTORICAL/ISKI_RM-006_PLURALISTIC_INFRASTRUCTURE_FRAMEWORK_v0.1.md` | v1.0 |
+| RM-007 | Technical Requirements and Risk Assessment | 0.1 | Superseded (adopted as v1.0, DEC-026) | `02_HISTORICAL/ISKI_RM-007_TECHNICAL_REQUIREMENTS_AND_RISK_ASSESSMENT_v0.1.md` | v1.0 |
 
 **Integrity note:** RM-001 v0.1 was preserved byte-identical to the supplied source (SHA-256 `017c9b124e3afda9…`). The Foundational Identity v0.1 and Research Charter v0.1 files were retrieved from the owner's Drive `ISKI` folder and match the sizes recorded there.
 
@@ -124,8 +126,8 @@ These are handoff aids. They do not replace the core documents and do not indepe
 | RM-004 | AI Ethics and Responsibility Framework | 4 | v0.2 **adopted** 2026-12-28 (DEC-022) | `ISKI_RM-004_AI_ETHICS_AND_RESPONSIBILITY_FRAMEWORK_v0.2.md` |
 | RM-005 | UIRT Research Specification | 5 | v1.0 **adopted** 2026-12-28 (DEC-015); protocol only, no experiment | `ISKI_RM-005_UIRT_RESEARCH_SPECIFICATION_v1.0.md` |
 | RM-006 | Pluralistic Infrastructure Framework | 6 | v1.0 **adopted** 2026-12-28 (DEC-024) | `ISKI_RM-006_PLURALISTIC_INFRASTRUCTURE_FRAMEWORK_v1.0.md` |
-| RM-007 | Technical Requirements and Risk Assessment | 7 | Scope approved (DEC-025); v0.1 drafted 2026-12-28; owner review pending | `ISKI_RM-007_TECHNICAL_REQUIREMENTS_AND_RISK_ASSESSMENT_v0.1.md` |
-| RM-008 | Governance and Independence Framework | 8 | Not started | — |
+| RM-007 | Technical Requirements and Risk Assessment | 7 | v1.0 **adopted** 2026-12-28 (DEC-026) | `ISKI_RM-007_TECHNICAL_REQUIREMENTS_AND_RISK_ASSESSMENT_v1.0.md` |
+| RM-008 | Governance, Independence, and Long-Term Stewardship Framework | 8 | Scope drafted 2026-12-28 (`ISKI_RM-008_SCOPE_v1.0.md`); owner approval pending | `ISKI_RM-008_SCOPE_v1.0.md` |
 
 Completion of these deliverables does not authorise production implementation.
 
