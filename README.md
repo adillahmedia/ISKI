@@ -42,7 +42,7 @@ All four core documents are **proposed and not yet ratified**. RM-001 exists as 
 
 ## Standing rules
 
-- **Canonical home: this repository (GitHub).** The Drive `ISKI` folder is a working/export copy only; on any divergence the repository prevails (DEC-016).
+- **GitHub-only (DEC-016/017).** This repository is the sole canonical home. The Drive folder is a frozen archived snapshot (2026-12-28) — do not edit it; on any divergence the repository prevails. No mirroring to Drive any more.
 - Never delete a historical version.
 - Never overwrite a source document with a summary.
 - A filename never establishes a version; internal metadata does.
