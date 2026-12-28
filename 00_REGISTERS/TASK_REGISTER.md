@@ -31,6 +31,7 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-015 | First Track 1 verification exercise — apply RM-001's distinctions to a worked example. | `ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md` | Evidence tables per ISKI-VERIF-001 §7; no authentication claim made; proposals P-1…P-3 recorded for owner | 2026-12-27 |
 | TASK-016 | Second Track 1 verification exercise — "mistake, forgetfulness, and compulsion" cluster (candidate delegated to agent, DEC-013). | `ISKI_TRACK1_VERIFICATION_EXERCISE_002_v1.0.md` | Evidence tables per ISKI-VERIF-001 §7; route-scoped assessments unflattened; no authentication or ruling made; RM-001 v0.3 P-1…P-3 tested load-bearing; escalations E-1…E-4 recorded | 2026-12-27 |
 | TASK-017 | Incorporate RM-001 amendments P-1…P-3 into v0.3 (owner agreed, DEC-012). | `ISKI_RM-001_SOURCE_AND_AUTHORITY_FRAMEWORK_v0.3.md` | Diff v0.2→v0.3 confined to version line + three insertions; v0.2 preserved unmodified in `02_HISTORICAL/`; categories A–G intact | 2026-12-27 |
+| TASK-018 | Third Track 1 verification exercise — "two weighty things" (Thaqalayn) cluster across Sunni and Shīʿī collections (cross-tradition test, EX-002 §9). | `ISKI_TRACK1_VERIFICATION_EXERCISE_003_v1.0.md` | Symmetric recording of occurrences/assessments/readings; no authentication or adjudication; RM-002 §9 tradition axis tested; escalations E-1…E-4 (incl. Shīʿī Tier-1 retrieval gap) | 2026-12-27 |
 
 ## 4. Authorised work in progress
 

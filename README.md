@@ -16,6 +16,7 @@ ISKI/
 ├── ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md           How agent verification is performed (DEC-009)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md       TASK-015 worked example (RM-001 test)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_002_v1.0.md       TASK-016 second worked example (RM-001 v0.3 test)
+├── ISKI_TRACK1_VERIFICATION_EXERCISE_003_v1.0.md       TASK-018 third worked example (cross-tradition test)
 ├── ISKI_FIRST_SESSION_REPORT_v1.0.md        First-session comprehension and reconciliation
 ├── 00_REGISTERS/
 │   ├── DOCUMENT_REGISTER.md                 Document IDs, versions, statuses, locations
