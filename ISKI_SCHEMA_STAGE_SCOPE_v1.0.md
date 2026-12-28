@@ -2,7 +2,7 @@
 
 **Document ID:** SCHEMA-SCOPE
 **Version:** 1.0
-**Status:** Draft scope — **owner approval pending**; this is **not** a schema, and no schema design is authorised until the owner approves this scope
+**Status:** Approved scope (owner DEC-031, 2026-12-28) — authorises drafting the schema specification only; this is **not** a schema and authorises no implementation
 **Parent documents:** ISKI Research Map v0.1 §8 (Phase B); RM-003 v0.2 (REQ-01…11, N-1, §14 deferred items); RM-002 v1.0 (CB-01…07 contested boundaries); RM-006 v1.0 (I-1…I‑6); RM-007 v1.0 (TR-01…26); EX-001…004 (acceptance fixtures); Charter §15 (implementation discipline)
 **Sequencing:** owner instruction 2026‑12‑28 — **Phase B completes before Phase C–E substantive work**
 **Prepared:** 2026‑12‑28
