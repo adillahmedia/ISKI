@@ -2,7 +2,7 @@
 
 **Document ID:** TECHEVAL-SCOPE
 **Version:** 1.0
-**Status:** Draft scope — **owner approval pending**; **sequenced after Phase B completion per owner instruction 2026‑12‑28** ("Finish Phase B first before Phase C to E"). Drafting this scope now; the research itself begins only after Phase B completes and the owner approves this scope.
+**Status:** Approved scope (owner DEC-034, 2026-12-28) — Phase B complete (DEC-033); authorises desk evaluation only; **sequenced after Phase B completion per owner instruction 2026‑12‑28** ("Finish Phase B first before Phase C to E"). Drafting this scope now; the research itself begins only after Phase B completes and the owner approves this scope.
 **Parent documents:** ISKI Research Map v0.1 §8 (Phase E: technology evaluation; controlled pilot proposals); RM-007 v1.0 (TR-01…26 criteria source, §3 GitHub adequacy, gates G-2…G-5); RM-006 v1.0 (I-6 exit); RM-008 v1.0 (independence criteria); Charter §15 (technology follows requirements)
 **Prepared:** 2026‑12‑28 (owner‑directed)
 

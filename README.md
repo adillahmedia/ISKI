@@ -26,7 +26,8 @@ ISKI/
 ├── ISKI_GATE_G2_EXPORT_REBUILD_EXERCISE_v1.0.md  G-2 export/rebuild evidence (TASK-040)
 ├── ISKI_SCHEMA_STAGE_SCOPE_v1.0.md          Phase B schema-stage scope (approved DEC-031)
 ├── ISKI_SCHEMA_SPECIFICATION_v1.0.md        Phase B schema specification (adopted v1.0, DEC-033)
-├── ISKI_TECHNOLOGY_EVALUATION_SCOPE_v1.0.md  Phase E technology-evaluation scope (draft; sequenced after Phase B)
+├── ISKI_TECHNOLOGY_EVALUATION_SCOPE_v1.0.md  Phase E technology-evaluation scope (approved DEC-034)
+├── ISKI_TECHNOLOGY_EVALUATION_v0.1.md       Phase E technology evaluation (draft v0.1)
 ├── ISKI_PARTNER_OPTIONS_BRIEFING_v0.1.md    TASK-010 partner/funder options briefing (all accepted DEC-030)
 ├── ISKI_PARTNER_SAFEGUARD_CRITERIA_v0.1.md  TASK-010 partner safeguard criteria (TASK-045)
 ├── ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md           How agent verification is performed (DEC-009)
@@ -54,7 +55,7 @@ ISKI/
 
 ## Current status
 
-All four core documents are **ratified** (DEC-029, 2026-12-28). RM-001 exists as v0.3; RM-002 and RM-005 are adopted as v1.0 (DEC-014/DEC-015, 2026-12-28); RM-003 is adopted as v0.2 (DEC-019); RM-004 is adopted as v0.2 (DEC-022); Phase A complete (DEC-028); core documents ratified (DEC-029). G-2 evidence recorded (TASK-040); Phase B schema scope approved, specification drafted (DEC-031, TASK-046); TASK-010 vision briefing delivered (TASK-043); all partner options accepted, criteria derived (DEC-030, TASK-045). Phase B complete: schema specification adopted (DEC-033, TASK-048); owner D-decisions recorded (DEC-032). No implementation is authorised, and agent verification is not scholarly authentication (see the Source Verification Protocol).
+All four core documents are **ratified** (DEC-029, 2026-12-28). RM-001 exists as v0.3; RM-002 and RM-005 are adopted as v1.0 (DEC-014/DEC-015, 2026-12-28); RM-003 is adopted as v0.2 (DEC-019); RM-004 is adopted as v0.2 (DEC-022); Phase A complete (DEC-028); core documents ratified (DEC-029). G-2 evidence recorded (TASK-040); Phase B schema scope approved, specification drafted (DEC-031, TASK-046); TASK-010 vision briefing delivered (TASK-043); all partner options accepted, criteria derived (DEC-030, TASK-045). Phase B complete: schema specification adopted (DEC-033, TASK-048); owner D-decisions recorded (DEC-032). Phase E technology evaluation drafted (DEC-034, TASK-049). No implementation is authorised, and agent verification is not scholarly authentication (see the Source Verification Protocol).
 
 ## Standing rules
 
