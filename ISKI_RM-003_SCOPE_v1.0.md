@@ -2,7 +2,7 @@
 
 **Document ID:** RM-003-SCOPE
 **Version:** 1.0
-**Status:** Draft scope — **owner approval pending**; this is **not** the completed RM-003 deliverable, and no RM-003 research is authorised until the owner approves this scope
+**Status:** Approved scope (owner DEC-018, 2026-12-28) — authorises drafting RM-003 only; this is **not** the completed RM-003 deliverable
 **Parent documents:** ISKI Foundational Identity v0.3; ISKI Research Charter v0.3; ISKI Research Map v0.1; RM-001 v0.3; RM-002 v1.0 (DEC-014)
 **Research track:** Track 2 — Knowledge Representation
 **Prepared:** 2026-12-28 (next step directed by the owner, together with the adoption of RM-002/RM-005)
