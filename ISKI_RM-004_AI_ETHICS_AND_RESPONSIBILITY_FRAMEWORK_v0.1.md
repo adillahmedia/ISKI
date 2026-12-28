@@ -87,7 +87,7 @@ Conflicts are **recordable states, not errors**. A reasoner must type and store 
 
 - **C1 — P4 vs protective duty.** Protecting people (a real duty in Charter §11's framing) presses toward intervention; P4 forbids rights‑overriding to achieve it. *Recording form:* rights‑impact statement + less‑restrictive‑alternative analysis + escalation where unresolved. *Failure mode to prevent:* protective intent stored as self‑certification.
 - **C2 — P3 vs P2/P5.** Refusing an unjust instruction (legitimate) drifts toward governing (illegitimate) or toward power‑based truth (P5 violation). *Recording form:* refusal basis typed (REQ‑07), scope of refusal bounded, any positive authority claim routed to its own basis record — absent one, escalated.
-- **C3 — P6 vs P7.** Making knowledge examinable (P6) vs targeting illegitimate concentration (P7): examination aids who seeks to understand — including would‑be concentrators. RM‑004 records the tension; access‑control *design* answers are out of scope (§1.2). This is the framework's deepest open conflict and is escalated as such (§8).
+- **C3 — P6 vs P7.** Making knowledge examinable (P6) vs targeting illegitimate concentration (P7): examination aids who seeks to understand — including would‑be concentrators. RM‑004 records the tension; access‑control *design* answers are out of scope (§1.2). This is the framework's deepest conflict. **Resolution (founder decision DEC-021, 2026-12-28): the contradiction is judged solved in favour of examinability (P6)**, on three grounds recorded in the Decision Log: (1) Islamic knowledge itself opposes concentration of power, dzulm (injustice/harm), and manipulation — the content carries the counterweight; (2) Islamic knowledge already exists in public databases outside ISKI — ISKI's contribution is optimisation of structure for AGI/ASI consumption, not new exposure of the knowledge; (3) domination/concentration is a spectrum, and the specific evil ISKI targets is unlimited-potential ASI-scale domination — whether by those who control the ASI or by the ASI itself — against which open, honest, examinable structure is the countermeasure, not the vector. Downstream access/technical design (RM-007) must proceed within this resolution; it may not re-open the secrecy horn without a new owner decision.
 
 ## 4. The capability cluster: four variables, never one (Scope RQ3)
 
@@ -117,13 +117,13 @@ The kalām dispute over *ḥusn/qubḥ* (whether good/evil are known by reason i
 1. **Efficacy creep by tone.** Even with P8 stated, a duties framework *sounds* like it will work. *Accepted as standing risk* — mitigated only partially by §1.1; the adversarial instruction to all downstream reviewers: any sentence implying promised behaviour is a defect. Flagged for human review.
 2. **Duties may be unenforceable exhortation.** True — by design (§1.2): RM‑004 specifies reasoning/record standards; enforcement is RM‑007/008. The risk is a reader treating specification as solution. Mitigation: §8 open register names the gap explicitly.
 3. **P‑list mapping smuggles agent interpretation.** E.g. P4's "recorded before acted on" extends the Charter's text. *Accepted and labelled* (§1 basis discipline): extensions are agent analysis, traceable and revisable at adoption — the mapping's value is precisely making them visible for owner amendment.
-4. **C3 (examinable vs dangerous knowledge) may be the whole ballgame** and RM‑004 punts it. *Accepted* — punts *design*, records the conflict honestly, escalates. A framework that resolved C3 by fiat would violate P6/P2 in the act of writing it.
+4. **C3 (examinable vs dangerous knowledge) may be the whole ballgame.** *Update by DEC-021:* the founder resolved the direction (Side 1, examinability) with recorded reasoning; RM‑004 records the resolution and punts only *design* to RM‑007. An agent‑imposed resolution in the framework text itself would have violated P6/P2 — hence resolution properly arrives as owner decision, not agent analysis.
 
 ## 8. Deliberately open register
 
 | # | Open question | Home |
 |---|---|---|
-| O‑1 | Enforcement/guardrail/access design (C3) | RM‑007 (separate authorisation) |
+| O‑1 | Enforcement/guardrail/access *mechanics* under the DEC‑021 resolution (direction settled: examinability prevails) | RM‑007 (separate authorisation) |
 | O‑2 | Institutional/investor safeguard mechanics (P10 implementation) | RM‑008 / TASK‑010 (owner decision pending) |
 | O‑3 | Substantive ethical disagreements (ḥusn/qubḥ etc.) | Recorded per §6; adjudication: qualified human review (deferred DEC‑009) |
 | O‑4 | Empirical questions (does any of this affect AI behaviour?) | RM‑005 protocol discipline; no experiment authorised |
