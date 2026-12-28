@@ -58,6 +58,7 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-042 | Draft technology-evaluation scope (Phase E), sequenced after Phase B per owner instruction. | `ISKI_TECHNOLOGY_EVALUATION_SCOPE_v1.0.md` | TR-01…26 criteria matrix; desk-only; execution gated on Phase B completion + owner scope approval; no trials authorised | 2026-12-28 |
 | TASK-043 | TASK-010 phase 1: record owner vision inputs (V-1…V-4) and deliver partner/funder options briefing. | `ISKI_PARTNER_OPTIONS_BRIEFING_v0.1.md` | Vision recorded 2026-12-28; 10 partner types briefed against RM-008 F-criteria + V-1/V-2; owner accept/conditional/avoid marks pending; no commitment authorised | 2026-12-28 |
 | TASK-044 | Execute owner ratification of core documents (DEC-029). | Identity v0.3; Charter v0.3; RM-001 v0.3; Research Map v0.1 | Status lines updated in all four; version-history ratification rows added (Identity, Charter); texts otherwise unchanged; registers/README updated | 2026-12-28 |
+| TASK-045 | TASK-010 phase 2: derive partner safeguard criteria from owner acceptance of all options (DEC-030). | `ISKI_PARTNER_SAFEGUARD_CRITERIA_v0.1.md` | Universal safeguards U-1…U-7 (V-1…V-4 × RM-008 F-1…F-5); per-type guardrails for all 10 types; acceptance ≠ deal approval stated; no commitment authorised; briefing marks updated | 2026-12-28 |
 
 ## 4. Authorised work in progress
 

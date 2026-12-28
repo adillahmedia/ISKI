@@ -2,7 +2,7 @@
 
 **Document ID:** TASK010-BRIEF
 **Version:** 0.1
-**Status:** Briefing for owner choice — **owner selections pending**; not a legal recommendation. **No partner, investor, or funding commitment is authorised by this briefing** (TASK-010 gate: qualified legal/governance review before any commitment).
+**Status:** Briefing for owner choice — **owner accepted all 10 options (DEC-030, 2026-12-28)**; not a legal recommendation. **No partner, investor, or funding commitment is authorised by this briefing** (TASK-010 gate: qualified legal/governance review before any commitment).
 **Parent documents:** RM-008 v1.0 (§3 independence criteria, §6 F-1…F-5); Charter §13; RM-006 v1.0 (§5 anti-capture); DEC-021 (FC-1/FC-5); TASK-010
 **Prepared:** 2026-12-28 (owner vision recorded same date)
 
@@ -25,16 +25,16 @@
 
 | # | Partner type | What it could give ISKI | Main risks (against RM-008 F‑1…F‑5 + V‑1/V‑2) | Your mark |
 |---|---|---|---|---|
-| 1 | Individual donors & community supporters (incl. waqf‑style endowment giving) | Funding aligned with community; no control expected | Slow, small at first; donor‑relation overhead | ☐ |
-| 2 | Islamic scholarly institutions & universities | Research partnership; credible scholarly review (fills Phase C's independent‑criticism gap) | Academic timelines; institutional agendas in interpretation layers | ☐ |
-| 3 | Philanthropic foundations (Islamic and general) | Grants for corpus/research work | Programme restrictions; reporting burden; priority drift | ☐ |
-| 4 | Commercial licensees (publishers, education technology) | Revenue under V‑2 commercial permission | Pressure toward enclosure of matn (V‑1 risk); brand misuse | ☐ |
-| 5 | AI companies (licensing for research/training under V‑2) | Revenue; your permission model applied exactly where V‑2 aims | Training use is irreversible and hard to audit; counterparty scale vs yours (capture risk F‑5) | ☐ |
-| 6 | Technology & hosting providers | Infrastructure, compute, credits | Platform capture (RM‑007 R‑4); dependence creep | ☐ |
-| 7 | Governments & state cultural/technology programmes | Scale funding; distribution reach | Political conditions; single‑party dependence (Charter §13 names governments expressly); regional limits on a universal project | ☐ |
-| 8 | Open community contributors (non‑financial: translators, reviewers, developers) | Growth speed; review capacity; pluralism in action (RM‑006) | Quality variance; coordination load; licence clarity for contributions | ☐ |
-| 9 | Steward‑owned vehicle with investors (purpose‑locked structure, legal form TBD) | Growth capital with mission lock designed in | Legal complexity; investor expectations vs V‑4 speed; requires the qualified review TASK‑010 mandates | ☐ |
-| 10 | Self‑funded only (no partners) | Total control; zero capture risk | Conflicts with V‑4 (grow fast) — listed as baseline for honest comparison | ☐ |
+| 1 | Individual donors & community supporters (incl. waqf‑style endowment giving) | Funding aligned with community; no control expected | Slow, small at first; donor‑relation overhead | Accepted |
+| 2 | Islamic scholarly institutions & universities | Research partnership; credible scholarly review (fills Phase C's independent‑criticism gap) | Academic timelines; institutional agendas in interpretation layers | Accepted |
+| 3 | Philanthropic foundations (Islamic and general) | Grants for corpus/research work | Programme restrictions; reporting burden; priority drift | Accepted |
+| 4 | Commercial licensees (publishers, education technology) | Revenue under V‑2 commercial permission | Pressure toward enclosure of matn (V‑1 risk); brand misuse | Accepted |
+| 5 | AI companies (licensing for research/training under V‑2) | Revenue; your permission model applied exactly where V‑2 aims | Training use is irreversible and hard to audit; counterparty scale vs yours (capture risk F‑5) | Accepted |
+| 6 | Technology & hosting providers | Infrastructure, compute, credits | Platform capture (RM‑007 R‑4); dependence creep | Accepted |
+| 7 | Governments & state cultural/technology programmes | Scale funding; distribution reach | Political conditions; single‑party dependence (Charter §13 names governments expressly); regional limits on a universal project | Accepted |
+| 8 | Open community contributors (non‑financial: translators, reviewers, developers) | Growth speed; review capacity; pluralism in action (RM‑006) | Quality variance; coordination load; licence clarity for contributions | Accepted |
+| 9 | Steward‑owned vehicle with investors (purpose‑locked structure, legal form TBD) | Growth capital with mission lock designed in | Legal complexity; investor expectations vs V‑4 speed; requires the qualified review TASK‑010 mandates | Accepted |
+| 10 | Self‑funded only (no partners) | Total control; zero capture risk | Conflicts with V‑4 (grow fast) — listed as baseline for honest comparison | Accepted |
 
 ## 3. Suggested path
 
@@ -47,5 +47,11 @@
 This briefing must not choose for you: every row carries its principal risk against *your own* criteria (F‑1…F‑5, V‑1, V‑2), including option 5, where benefit and capture risk are both highest. If a row's risk column understates anything you can see, correct it — your correction becomes part of the record.
 
 —
+
+## 5. Owner decision record
+
+2026‑12‑28: owner accepted **all ten** partner types (DEC‑030). Safeguard criteria derived in `ISKI_PARTNER_SAFEGUARD_CRITERIA_v0.1.md` (TASK010-CRIT, TASK‑045): universal safeguards U‑1…U‑7 plus per‑type guardrails. Acceptance of types is not acceptance of any specific deal; the TASK‑010 pre‑commitment legal‑review gate stands.
+
+---
 
 **END OF PARTNER OPTIONS BRIEFING**
