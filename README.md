@@ -19,6 +19,7 @@ ISKI/
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_002_v1.0.md       TASK-016 second worked example (RM-001 v0.3 test)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_003_v1.0.md       TASK-018 third worked example (cross-tradition test)
 ├── ISKI_FIRST_SESSION_REPORT_v1.0.md        First-session comprehension and reconciliation
+├── 01_MIGRATION_PACKAGE/                    Original migration-package sources (verbatim, DEC-016)
 ├── 00_REGISTERS/
 │   ├── DOCUMENT_REGISTER.md                 Document IDs, versions, statuses, locations
 │   ├── DECISION_LOG.md                      Owner decisions, proposals, historical leads
@@ -41,6 +42,7 @@ All four core documents are **proposed and not yet ratified**. RM-001 exists as 
 
 ## Standing rules
 
+- **Canonical home: this repository (GitHub).** The Drive `ISKI` folder is a working/export copy only; on any divergence the repository prevails (DEC-016).
 - Never delete a historical version.
 - Never overwrite a source document with a summary.
 - A filename never establishes a version; internal metadata does.
