@@ -123,6 +123,16 @@ REQ‑01→SourceOccurrence/TextUnitVariant+C‑1 · REQ‑02→locator fields+C
 - **D‑8** Display‑summary presentation rules beyond link‑through (UX stage).
 - **D‑9** Agent‑record privacy minima for living persons.
 
+## 9.1 Owner decisions on D-items (DEC-032, 2026-12-28)
+
+- **D-2: Agreed** — no first-class Work entity; work-family Relationships only.
+- **D-3: Agreed** — date ranges and explicit "unknown" allowed; original wording preserved; no faked precision.
+- **D-5: Agreed** — founder-steward maintains the methodology registry initially; reviewed each adoption cycle; additions open to proposal.
+- **D-6: Agreed** — Arabic + English labels over stable language-neutral codes.
+- **D-9: Resolved source-based** — biographical/agent detail is sourced, never invented: historical transmitters from rijāl/tarīkh kitāb (e.g. al-Tārīkh al-Kabīr, al-Awsaṭ, al-Ṣaghīr of al-Bukhārī and cognate works), cited as provenance; living persons limited to attribution-essential data.
+- **D-7: Starting sources directed and surveyed** — owner directed search for trustworthy complete Qurʾān websites with qirāʾāt, revisitable by scholars involved in the project. Survey (2026-12-28) found the King Fahd Glorious Qurʾān Printing Complex (KFGQPC) mushaf texts the authoritative common source: structured multi-riwayah data with per-file source + SHA-256 provenance (quran.ws); page-faithful complete mushafs — Ḥafṣ prints (1441/1422/1405 AH), Warsh (1428 AH) — via Wahy (Tafsir Center); complete print-ready PDFs per riwayah (Ḥafṣ, Warsh, Qalun, al-Douri, Shuʿbah) rendered from KFGQPC masters (pdf.quran.ws). Tanzil Uthmani text v1.1 (Ḥafṣ ʿan ʿĀṣim, Madina order, verbatim-use terms) noted as secondary. **Starting reference for schema-stage purposes: KFGQPC texts as accessed via quran.ws (data) with Wahy / pdf.quran.ws for page verification; licence terms verified at any use; formulations revisitable by involved scholars per owner instruction.**
+- **D-1 / D-4 / D-8: remain deferred as proposed** (key syntax → Phase E; digest algorithm → Phase E; display rules → UX stage).
+
 ## 10. Adversarial pass (separate agent role)
 
 1. **Ḥadīth‑overfit (RM‑003 §15.3).** Entities are category‑neutral and EX‑004 (Qurʾānic) passes; fiqh/kalām shapes remain untested — recorded as future‑fixture work, not solved here.

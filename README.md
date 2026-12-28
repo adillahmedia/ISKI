@@ -54,7 +54,7 @@ ISKI/
 
 ## Current status
 
-All four core documents are **ratified** (DEC-029, 2026-12-28). RM-001 exists as v0.3; RM-002 and RM-005 are adopted as v1.0 (DEC-014/DEC-015, 2026-12-28); RM-003 is adopted as v0.2 (DEC-019); RM-004 is adopted as v0.2 (DEC-022); Phase A complete (DEC-028); core documents ratified (DEC-029). G-2 evidence recorded (TASK-040); Phase B schema scope approved, specification drafted (DEC-031, TASK-046); TASK-010 vision briefing delivered (TASK-043); all partner options accepted, criteria derived (DEC-030, TASK-045). No implementation is authorised, and agent verification is not scholarly authentication (see the Source Verification Protocol).
+All four core documents are **ratified** (DEC-029, 2026-12-28). RM-001 exists as v0.3; RM-002 and RM-005 are adopted as v1.0 (DEC-014/DEC-015, 2026-12-28); RM-003 is adopted as v0.2 (DEC-019); RM-004 is adopted as v0.2 (DEC-022); Phase A complete (DEC-028); core documents ratified (DEC-029). G-2 evidence recorded (TASK-040); Phase B schema scope approved, specification drafted (DEC-031, TASK-046); TASK-010 vision briefing delivered (TASK-043); all partner options accepted, criteria derived (DEC-030, TASK-045). Owner schema D-decisions recorded; D-7 starting sources identified (DEC-032, TASK-047). No implementation is authorised, and agent verification is not scholarly authentication (see the Source Verification Protocol).
 
 ## Standing rules
 
