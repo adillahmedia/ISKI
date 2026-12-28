@@ -26,6 +26,7 @@ ISKI/
 ├── ISKI_GATE_G2_EXPORT_REBUILD_EXERCISE_v1.0.md  G-2 export/rebuild evidence (TASK-040)
 ├── ISKI_SCHEMA_STAGE_SCOPE_v1.0.md          Phase B schema-stage scope (draft — owner approval pending)
 ├── ISKI_TECHNOLOGY_EVALUATION_SCOPE_v1.0.md  Phase E technology-evaluation scope (draft; sequenced after Phase B)
+├── ISKI_PARTNER_OPTIONS_BRIEFING_v0.1.md    TASK-010 partner/funder options briefing (owner marks pending)
 ├── ISKI_SOURCE_VERIFICATION_PROTOCOL_v1.0.md           How agent verification is performed (DEC-009)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_001_v1.0.md       TASK-015 worked example (RM-001 test)
 ├── ISKI_TRACK1_VERIFICATION_EXERCISE_002_v1.0.md       TASK-016 second worked example (RM-001 v0.3 test)
@@ -51,7 +52,7 @@ ISKI/
 
 ## Current status
 
-All four core documents are **proposed and not yet ratified**. RM-001 exists as v0.3; RM-002 and RM-005 are adopted as v1.0 (DEC-014/DEC-015, 2026-12-28); RM-003 is adopted as v0.2 (DEC-019); RM-004 is adopted as v0.2 (DEC-022); Phase A is complete (DEC-028). RM-007 gate G-2 evidence recorded (TASK-040); Phase B schema-stage scope drafted first per owner instruction (TASK-041/042). No implementation is authorised, and agent verification is not scholarly authentication (see the Source Verification Protocol).
+All four core documents are **proposed and not yet ratified**. RM-001 exists as v0.3; RM-002 and RM-005 are adopted as v1.0 (DEC-014/DEC-015, 2026-12-28); RM-003 is adopted as v0.2 (DEC-019); RM-004 is adopted as v0.2 (DEC-022); Phase A complete (DEC-028); core documents ratified (DEC-029). G-2 evidence recorded (TASK-040); Phase B schema scope first per owner instruction (TASK-041/042); TASK-010 vision briefing delivered (TASK-043). No implementation is authorised, and agent verification is not scholarly authentication (see the Source Verification Protocol).
 
 ## Standing rules
 
