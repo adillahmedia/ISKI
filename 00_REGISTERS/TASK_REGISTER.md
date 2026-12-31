@@ -64,6 +64,7 @@ This register tracks assigned work: its purpose, expected output, dependencies, 
 | TASK-048 | Execute owner adoption of schema specification as v1.0 (DEC-033); Phase B complete. | `ISKI_SCHEMA_SPECIFICATION_v1.0.md` | Diff v0.1→v1.0 = version/status lines only; v0.1 preserved in `02_HISTORICAL/`; registers/README updated | 2026-12-28 |
 | TASK-049 | Execute Phase E technology evaluation (desk research) under approved scope (DEC-034). | `ISKI_TECHNOLOGY_EVALUATION_v0.1.md` | Four substrate patterns scored against TR clusters; no single pattern sufficient (A+C recommended concept); TR-17 gap is schema-implementation, not technology; pilot candidates P-1…P-3 recorded unauthorised; adversarial pass recorded | 2026-12-28 |
 | TASK-050 | Execute owner adoption of technology evaluation as v1.0 (DEC-035). | `ISKI_TECHNOLOGY_EVALUATION_v1.0.md` | Diff v0.1→v1.0 = version/status lines only; v0.1 preserved in `02_HISTORICAL/`; registers/README updated | 2026-12-28 |
+| TASK-051 | Write complete project summary for AI agents (owner request): vision, character, decisions, state, agent conduct rules. | `ISKI_PROJECT_SUMMARY_FOR_AI_AGENTS.md` | Self-contained briefing covering identity/principles, DEC-021 stance, pluralism/TASK-010 vision, RM-001…008 + schema + tech-eval state, governance, repo map, agent rules, open threads | 2026-12-28 |
 
 ## 4. Authorised work in progress
 
